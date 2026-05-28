@@ -85,7 +85,7 @@ pm.test("Validar mensagem de erro para formato de idade", function () {
     var json = pm.response.json();
     pm.expect(json.codigoErro).to.eql("IDADE_INVALIDA");
 });
-
+```
 Caso de Teste 04 — Erro: Idade Fora do Escopo Real
 Request Body (JSON):
 
