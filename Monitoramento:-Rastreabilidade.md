@@ -66,11 +66,11 @@ Nesta seção, os **25 Testes de Aceite (T1 a T25)** validam a aderência do sof
 
 ---
 
-### Parte 2: Cobertura dos Modos de Falha (Testes de Controle)
+### Parte 2: Cobertura dos Modos de Falha - Testes de Controle
 
-Nesta seção, os **25 Testes de Controle de Falha (TF1 a TF25)** validam a robustez do sistema, correlacionando o requisito impactado ao respectiva falha técnica e seu identificador único.
+Nesta seção, os **25 Testes de Controle de Falha** validam a robustez do sistema, correlacionando o requisito impactado ao respectiva falha técnica e seu identificador único.
 
-| Teste | R1 | R2 | R3 | R4 | R5 | R6 | R7 | R8 | F1 a F25 (Modo de Falha Mapeado) | Estado |
+| Teste | R1 | R2 | R3 | R4 | R5 | R6 | R7 | R8 | F1 a F25 - Modo de Falha Mapeado | Estado |
 | :---: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- | :---: |
 | **TF1** | A | - | - | - | - | - | - | - | **F1** – Sistema não salva idoso | **A** |
 | **TF2** | A | - | - | - | - | - | - | - | **F2** – Campos obrigatórios aceitos | **A** |
