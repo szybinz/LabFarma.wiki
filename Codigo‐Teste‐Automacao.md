@@ -47,7 +47,7 @@ Corpo da Requisição (JSON Body):
 }
 ```
 Scripts de Validação (Aba Tests):
-
+```javascript
 pm.test("Status code deve ser 400", function () {
     pm.response.to.have.status(400);
 });
@@ -56,3 +56,4 @@ pm.test("Validar mensagem de erro de email", function () {
     var json = pm.response.json();
     pm.expect(json.mensagem).to.eql("Email inválido");
 });
+```
