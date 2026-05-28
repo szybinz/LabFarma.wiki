@@ -39,20 +39,20 @@ F25 | RF2 - Cadastro de medicamentos | Sistema lento no cadastro | Má experiên
 
 ## Critérios da Matriz
 
-### 📌 Severidade
+### Severidade
 * **1 a 3** → Baixa
 * **4 a 6** → Média
 * **7 a 8** → Alta
 * **9 a 10** → Crítica
 
-### 📉 Ocorrência
+### Ocorrência
 * **1 a 3** → Baixa
 * **4 a 6** → Média
 * **7 a 10** → Alta
 
 ---
 
-## 📊 Matriz de Risco FMEA
+## Matriz de Risco FMEA
 
 | Severidade \ Ocorrência | Baixa (1-3) | Média (4-6) | Alta (7-10) |
 | :--- | :--- | :--- | :--- |
@@ -63,9 +63,9 @@ F25 | RF2 - Cadastro de medicamentos | Sistema lento no cadastro | Má experiên
 
 ---
 
-## 🔍 Interpretação da Matriz
+## Interpretação da Matriz
 
-### 🔴 Riscos Críticos
+### Riscos Críticos
 As falhas classificadas como críticas possuem alto impacto para o usuário e podem comprometer diretamente o controle da administração de medicamentos dos idosos.
 
 **Principais riscos críticos identificados:**
@@ -77,17 +77,17 @@ As falhas classificadas como críticas possuem alto impacto para o usuário e po
 
 ---
 
-### 🟡 Riscos Altos
+### Riscos Altos
 As falhas de risco alto afetam diretamente a confiabilidade e funcionamento do sistema, exigindo testes frequentes de validação, integração e persistência.
 
 ---
 
-### 🟢 Riscos Médios
+### Riscos Médios
 As falhas médias possuem impacto reduzido, porém devem ser monitoradas para evitar degradação da experiência do usuário.
 
 ---
 
-## 🚀 Prioridade de Tratamento
+## Prioridade de Tratamento
 
 As falhas com maior prioridade de tratamento são:
 * F5
@@ -96,4 +96,4 @@ As falhas com maior prioridade de tratamento são:
 * F18
 * F23
 
-> ⚠️ **Nota:** Esta ordem de prioridade foi estabelecida devido aos maiores índices de RPN (Risk Priority Number) encontrados durante a análise FMEA.
+> **Nota:** Esta ordem de prioridade foi estabelecida devido aos maiores índices de RPN (Risk Priority Number) encontrados durante a análise FMEA.
