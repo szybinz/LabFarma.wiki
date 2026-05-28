@@ -42,6 +42,7 @@ Evidência CT01.2 — Validação de Nome Obrigatório
 Status Retornado: 400 Bad Request
 
 Response Body (JSON):
+```json
 {
   "status": "erro",
   "mensagem": "O nome do idoso é obrigatório.",
