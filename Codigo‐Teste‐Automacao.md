@@ -21,7 +21,8 @@ Para a validação automatizada das classes de Partição de Equivalência do en
   "email": "usuario@email.com",
   "senha": "12345678",
   "dataNascimento": "2000-05-10"
-} ```
+} 
+```
 
 * **Scripts de Validação (Aba Tests):**
 ```javascript
