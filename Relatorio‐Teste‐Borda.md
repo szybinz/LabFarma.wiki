@@ -49,5 +49,7 @@ Response Body (JSON):
   }
 }
 ```
-Total de Testes	Aprovados	Reprovados	Taxa de Sucesso
-3	3	0	100%
+Resumo Estatístico
+Total de Testes | Aprovados | Reprovados | Taxa de Sucesso
+-- | -- | -- | --
+3 | 3 | 0 | 100%
