@@ -8,7 +8,7 @@ Esta página documenta os scripts JavaScript inseridos na aba **Tests** do Postm
 
 ---
 
-## 🧪 Scripts de Teste por Cenário (Postman - Tests)
+## Scripts de Teste por Cenário (Postman - Tests)
 
 ### Caso de Teste 06.1 — Borda Inválida (Idade: 49 anos)
 * **Request Body (JSON):**
