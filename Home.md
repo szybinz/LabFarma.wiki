@@ -1,4 +1,4 @@
-# 💊 LabFarma
+# LabFarma
 ### Sistema de Gerenciamento de Medicamentos
 
 O LabFarma é um sistema desenvolvido com o objetivo de auxiliar famílias e cuidadores no gerenciamento da rotina de medicamentos de idosos. A plataforma permite registrar medicamentos, horários de administração e acompanhar o histórico de doses tomadas, contribuindo para uma melhor organização do cuidado e redução de esquecimentos.
