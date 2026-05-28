@@ -39,9 +39,6 @@ $$\text{RPN} = \text{Severidade (S)} \times \text{Ocorrência (O)} \times \text{
 
 ---
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Tabela FMEA</h1>
 ID | Função | Modo de Falha | Efeito da Falha | Possível Causa | S | O | D | RPN | Ação de Controle
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 F1 | RF1 - Cadastro de idoso | Sistema não salva idoso | Perda de informações do paciente | Erro de banco de dados | 9 | 4 | 3 | 108 | Teste de persistência
@@ -69,10 +66,6 @@ F22 | RF1 - Cadastro de idoso | Caracteres especiais quebram sistema | Erro na a
 F23 | RF3 - Registro de administração | Dois usuários registram mesma dose | Duplicidade no histórico | Falha concorrência | 8 | 4 | 6 | 192 | Teste concorrente
 F24 | RF4 - Histórico de medicamentos | Usuário sem permissão acessa histórico | Vazamento de informações | Controle de acesso falho | 10 | 2 | 5 | 100 | Teste de permissão
 F25 | RF2 - Cadastro de medicamentos | Sistema lento no cadastro | Má experiência do usuário | Consulta ineficiente | 5 | 6 | 5 | 150 | Teste de desempenho
-
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 ## 2. Matriz FMEA (Severidade vs Ocorrência)
 
