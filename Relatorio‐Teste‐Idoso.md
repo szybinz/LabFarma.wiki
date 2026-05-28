@@ -46,7 +46,8 @@ Response Body (JSON):
   "mensagem": "O nome do idoso é obrigatório.",
   "codigoErro": "NOME_OBRIGATORIO",
   "timestamp": "2026-05-28T21:05:00.000Z"
-}```
+}
+```
 Total de Testes | Aprovados | Reprovados | Taxa de Sucesso
 -- | -- | -- | --
 4 | 4 | 0 | 100%
