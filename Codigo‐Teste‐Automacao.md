@@ -33,4 +33,5 @@ pm.test("Status code deve ser 201", function () {
 pm.test("Validar mensagem de sucesso", function () {
     var json = pm.response.json();
     pm.expect(json.mensagem).to.eql("Registrado com sucesso");
-}); ```
+}); 
+```
