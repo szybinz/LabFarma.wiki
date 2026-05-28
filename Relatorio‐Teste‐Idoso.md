@@ -37,7 +37,8 @@ Este relatório consolida os resultados obtidos a partir da execução automatiz
     "dataCadastro": "2026-05-28T21:00:00.000Z"
   }
 }
-```Evidência CT01.2 — Validação de Nome Obrigatório
+```
+Evidência CT01.2 — Validação de Nome Obrigatório
 Status Retornado: 400 Bad Request
 
 Response Body (JSON):
