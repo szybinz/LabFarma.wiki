@@ -21,3 +21,93 @@ Para a validação automatizada das classes de Partição de Equivalência do en
   "senha": "12345678",
   "dataNascimento": "2000-05-10"
 }
+
+pm.test("Status code deve ser 201", function () {
+    pm.response.to.have.status(201);
+});
+
+pm.test("Mensagem de sucesso", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Registrado com sucesso");
+});
+
+Caso de Teste 02 — Erro de Email Inválido
+Body (Payload):
+
+JSON
+{
+  "email": "usuarioemail.com",
+  "senha": "12345678",
+  "dataNascimento": "2000-05-10"
+}
+Aba Tests:
+
+JavaScript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem de erro de email", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Email inválido");
+});
+Caso de Teste 03 — Erro de Senha Inválida
+Body (Payload):
+
+JSON
+{
+  "email": "usuario@email.com",
+  "senha": "11111111",
+  "dataNascimento": "2000-05-10"
+}
+Aba Tests:
+
+JavaScript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem de erro de senha", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Senha inválida");
+});
+Caso de Teste 04 — Erro de Data de Nascimento Inválida (P1)
+Body (Payload):
+
+JSON
+{
+  "email": "usuario@email.com",
+  "senha": "12345678",
+  "dataNascimento": "2026-15-40"
+}
+Aba Tests:
+
+JavaScript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem de erro de data", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Data de nascimento inválida");
+});
+Caso de Teste 05 — Erro de Idade Insuficiente (P2)
+Body (Payload):
+
+JSON
+{
+  "email": "usuario@email.com",
+  "senha": "12345678",
+  "dataNascimento": "2012-05-10"
+}
+Aba Tests:
+
+JavaScript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem de erro de idade", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Idade insuficiente");
+});
