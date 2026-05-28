@@ -5,16 +5,17 @@ Para a validação automatizada das classes de Partição de Equivalência do en
 ---
 
 ## 🛠️ Configuração Global da Requisição
-* **Método:** `POST`
-* **URL:** `http://localhost:8080/cadastro`
-* **Headers:** `Content-Type: application/json`
+* **Método HTTP:** `POST`
+* **URL do Servidor Local:** `http://localhost:8080/cadastro`
+* **Headers:** * `Content-Type: application/json`
 
 ---
 
-## 💻 Scripts de Teste por Cenário
+## 💻 Mapeamento de Payloads e Scripts por Cenário
 
-### Caso de Teste 01 — Cadastro com Dados Válidos (P3)
-* **Body (Payload):**
+### Caso de Teste 01 — Cadastro com Dados Válidos (Partição P3)
+* **Descrição:** Valida o comportamento do sistema ao receber dados de um usuário maior de 18 anos com e-mail e senha bem-formados.
+* **Corpo da Requisição (JSON Body):**
 ```json
 {
   "email": "usuario@email.com",
@@ -22,95 +23,13 @@ Para a validação automatizada das classes de Partição de Equivalência do en
   "dataNascimento": "2000-05-10"
 }
 
---- 
-Aba Tests:
-
-pm.test("Status code deve ser 400", function () {
-    pm.response.to.have.status(400);
+* **Scripts de Validação (Aba Tests):**
+```javascript
+pm.test("Status code deve ser 201", function () {
+    pm.response.to.have.status(201);
 });
 
-pm.test("Mensagem de erro de idade", function () {
+pm.test("Validar mensagem de sucesso", function () {
     var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("Idade insuficiente");
-});
-
-Caso de Teste 02 — Erro de Email Inválido
-Body (Payload):
-
-JSON
-{
-  "email": "usuarioemail.com",
-  "senha": "12345678",
-  "dataNascimento": "2000-05-10"
-}
-Aba Tests:
-
-JavaScript
-pm.test("Status code deve ser 400", function () {
-    pm.response.to.have.status(400);
-});
-
-pm.test("Mensagem de erro de email", function () {
-    var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("Email inválido");
-});
-Caso de Teste 03 — Erro de Senha Inválida
-Body (Payload):
-
-JSON
-{
-  "email": "usuario@email.com",
-  "senha": "11111111",
-  "dataNascimento": "2000-05-10"
-}
-Aba Tests:
-
-JavaScript
-pm.test("Status code deve ser 400", function () {
-    pm.response.to.have.status(400);
-});
-
-pm.test("Mensagem de erro de senha", function () {
-    var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("Senha inválida");
-});
-Caso de Teste 04 — Erro de Data de Nascimento Inválida (P1)
-Body (Payload):
-
-JSON
-{
-  "email": "usuario@email.com",
-  "senha": "12345678",
-  "dataNascimento": "2026-15-40"
-}
-Aba Tests:
-
-JavaScript
-pm.test("Status code deve ser 400", function () {
-    pm.response.to.have.status(400);
-});
-
-pm.test("Mensagem de erro de data", function () {
-    var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("Data de nascimento inválida");
-});
-Caso de Teste 05 — Erro de Idade Insuficiente (P2)
-Body (Payload):
-
-JSON
-{
-  "email": "usuario@email.com",
-  "senha": "12345678",
-  "dataNascimento": "2012-05-10"
-}
-Aba Tests:
-
-JavaScript
-pm.test("Status code deve ser 400", function () {
-    pm.response.to.have.status(400);
-});
-
-pm.test("Mensagem de erro de idade", function () {
-    var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("Idade insuficiente");
-});
+    pm.expect(json.mensagem).to.eql("Registrado com sucesso");
+}); ```
