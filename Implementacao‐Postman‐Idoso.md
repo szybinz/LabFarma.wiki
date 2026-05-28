@@ -8,7 +8,7 @@ Esta página documenta a configuração global da requisição e os scripts Java
 
 ---
 
-## ⚙️ Configuração Padrão da Requisição
+## Configuração Padrão da Requisição
 
 * **Método:** `POST`
 * **URL:** `{{base_url}}/api/idosos`
@@ -17,7 +17,7 @@ Esta página documenta a configuração global da requisição e os scripts Java
 
 ---
 
-## 🧪 Casos de Teste Automatizados (Scripts Postman)
+## Casos de Teste Automatizados (Scripts Postman)
 
 ### Caso de Teste 01 — Cadastro Realizado com Sucesso (Classe Válida)
 * **Request Body (JSON):**
