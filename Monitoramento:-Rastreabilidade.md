@@ -66,34 +66,34 @@ Nesta seção, os **25 Testes de Aceite (T1 a T25)** validam a aderência do sof
 
 ---
 
-### Parte 2: Cobertura dos Modos de Falha da FMEA (F1 a F25)
+### Parte 2: Cobertura dos Modos de Falha (Testes de Controle)
 
-Nesta seção, os **25 Testes de Controle de Falha (TF1 a TF25)** garantem que os riscos técnicos listados no plano de mitigação estão sendo cobertos.
+Nesta seção, os **25 Testes de Controle de Falha (TF1 a TF25)** validam a robustez do sistema, correlacionando o requisito impactado ao respectiva falha técnica e seu identificador único.
 
-| Teste de Controle | F1 | F2 | F3 | F4 | F5 | F6 | F7 | F8 | F9 | F10 | F11 | F12 | F13 | F14 | F15 | F16 | F17 | F18 | F19 | F20 | F21 | F22 | F23 | F24 | F25 |
-| :---: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| **TF1** | A | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| **TF2** | - | A | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| **TF3** | - | - | A | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| **TF4** | - | - | - | I | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| **TF5** | - | - | - | - | A | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| **TF6** | - | - | - | - | - | I | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| **TF7** | - | - | - | - | - | - | C | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| **TF8** | - | - | - | - | - | - | - | A | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| **TF9** | - | - | - | - | - | - | - | - | I | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| **TF10** | - | - | - | - | - | - | - | - | - | A | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| **TF11** | - | - | - | - | - | - | - | - | - | - | I | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| **TF12** | - | - | - | - | - | - | - | - | - | - | - | A | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| **TF13** | - | - | - | - | - | - | - | - | - | - | - | - | I | - | - | - | - | - | - | - | - | - | - | - | - |
-| **TF14** | - | - | - | - | - | - | - | - | - | - | - | - | - | I | - | - | - | - | - | - | - | - | - | - | - |
-| **TF15** | - | - | - | - | - | - | - | - | - | - | - | - | - | - | C | - | - | - | - | - | - | - | - | - | - |
-| **TF16** | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | A | - | - | - | - | - | - | - | - | - |
-| **TF17** | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | I | - | - | - | - | - | - | - | - |
-| **TF18** | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | R | - | - | - | - | - | - | - |
-| **TF19** | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | I | - | - | - | - | - | - |
-| **TF20** | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | A | - | - | - | - | - |
-| **TF21** | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | I | - | - | - | - |
-| **TF22** | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | A | - | - | - |
-| **TF23** | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | A | - | - |
-| **TF24** | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | I | - |
-| **TF25** | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | C |
+| Teste | R1 | R2 | R3 | R4 | R5 | R6 | R7 | R8 | F1 a F25 (Modo de Falha Mapeado) | Estado |
+| :---: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- | :---: |
+| **TF1** | A | - | - | - | - | - | - | - | **F1** – Sistema não salva idoso | **A** |
+| **TF2** | A | - | - | - | - | - | - | - | **F2** – Campos obrigatórios aceitos | **A** |
+| **TF3** | A | - | - | - | - | - | - | - | **F3** – Dados inválidos aceitos | **A** |
+| **TF4** | - | I | - | - | - | - | - | - | **F4** – Medicamento não associado | **I** |
+| **TF5** | - | A | - | - | - | - | - | - | **F5** – Horário inválido aceito | **A** |
+| **TF6** | - | I | - | - | - | - | - | - | **F6** – Cadastro sem horário | **I** |
+| **TF7** | - | C | - | - | - | - | - | - | **F7** – Medicamento duplicado | **C** |
+| **TF8** | - | - | A | - | - | - | - | - | **F8** – Dose não registrada | **A** |
+| **TF9** | - | - | I | - | - | - | - | - | **F9** – Medicamento inexistente marcado | **I** |
+| **TF10**| - | - | A | - | - | - | - | - | **F10** – Registro sem data/hora | **A** |
+| **TF11**| - | - | I | - | - | - | - | - | **F11** – Registro sem responsável | **I** |
+| **TF12**| - | - | A | - | - | - | - | - | **F12** – Registro duplicado da dose | **A** |
+| **TF13**| - | - | - | I | - | - | - | - | **F13** – Histórico não carrega | **I** |
+| **TF14**| - | - | - | I | - | - | - | - | **F14** – Histórico com dados incorretos | **I** |
+| **TF15**| - | - | - | C | - | - | - | - | **F15** – Histórico alterado | **C** |
+| **TF16**| - | - | - | A | - | - | - | - | **F16** – Dados não atualizam | **A** |
+| **TF17**| A | - | - | - | - | - | - | - | **F17** – Sistema trava ao salvar | **I** |
+| **TF18**| - | R | - | - | - | - | - | - | **F18** – Queda de conexão no cadastro | **R** |
+| **TF19**| - | - | I | - | - | - | - | - | **F19** – Horário com timezone incorreto | **I** |
+| **TF20**| - | - | - | A | - | - | - | - | **F20** – Histórico exibe remédio errado | **A** |
+| **TF21**| - | I | - | - | - | - | - | - | **F21** – Dosagem negativa aceita | **I** |
+| **TF22**| A | - | - | - | - | - | - | - | **F22** – Caracteres especiais quebram app | **A** |
+| **TF23**| - | - | A | - | - | - | - | - | **F23** – Dois usuários salvam mesma dose | **A** |
+| **TF24**| - | - | - | - | I | - | - | - | **F24** – Acesso sem permissão ao histórico | **I** |
+| **TF25**| - | C | - | - | - | - | - | - | **F25** – Sistema lento no cadastro | **C** |
