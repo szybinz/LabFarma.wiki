@@ -43,19 +43,3 @@ $$\text{RPN} = \text{Severidade (S)} \times \text{Ocorrência (O)} \times \text{
 
 Representação gráfica matricial da distribuição dos riscos lógicos mapeados no produto LabFarm Web:
 
-▲ SEVERIDADE (S)
-       │
-(Alta) █ 10 │ [F19]                                  │ 
- 6-10  █  9 │ [F2, F10, F11, F14]                    │ 
-       █  8 │ [F1, F6, F7, F13, F16, F18, F22, F25]  │ 
-       █  7 │ [F4, F9, F17, F24]                     │ 
-       █  6 │ [F3, F5, F8, F20, F23]                 │ 
-       ├────┼────────────────────────────────────────┼──────────────────────────────
-(Baixa)█  5 │ [F12]                                  │ [F15] 
-  1-5  █  4 │                                        │ [F21] 
-       █  3 │                                        │ 
-       █  2 │                                        │ 
-       █  1 │                                        │ 
-       └────┴▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄┴▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄► OCORRÊNCIA (O)
-             1    2    3    4    5                    6    7    8    9    10
-             ◄───────── Baixa Ocorrência (1-5) ──────►◄──────── Alta Ocorrência (6-10) ──►
