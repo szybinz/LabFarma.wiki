@@ -7,7 +7,7 @@ Esta página centraliza o índice de engenharia de testes do projeto, utilizando
 ## 📂 Índice de Casos de Teste Individuais
 
 ### 🔄 1. Partição de Equivalência (10 Testes)
-* [CT-01 - Validação de Idade Válida no Cadastro (Aceite)](Link_da_sua_wiki/CT-01)
+* [CT-01 - Validação de Idade Válida no Cadastro (Aceite)](https://github.com/szybinz/LabFarma/wiki/Parti%C3%A7%C3%A3o-de-Equival%C3%AAncia/CT-01)
 * [CT-02 - Cadastro de Nome com Caracteres Alfabéticos (Aceite)](Link_da_sua_wiki/CT-02)
 * [CT-03 - Vinculação de Medicamento com ID Existente (Aceite)](Link_da_sua_wiki/CT-03)
 * [CT-04 - Registro de Dose por Cuidador Ativo (Aceite)](Link_da_sua_wiki/CT-04)
