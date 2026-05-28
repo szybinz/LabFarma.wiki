@@ -69,5 +69,33 @@ F25 | RF2 - Cadastro de medicamentos | Sistema lento no cadastro | Má experiên
 
 ## 2. Matriz FMEA (Severidade vs Ocorrência)
 
-Representação gráfica matricial da distribuição dos riscos lógicos mapeados no produto LabFarm Web:
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>= Matriz FMEA (Severidade × Ocorrência)</p><p>== Critérios da Matriz</p><p>=== Severidade</p><ul><li><p>1 a 3 → Baixa</p></li><li><p>4 a 6 → Média</p></li><li><p>7 a 8 → Alta</p></li><li><p>9 a 10 → Crítica</p></li></ul><p>=== Ocorrência</p><ul><li><p>1 a 3 → Baixa</p></li><li><p>4 a 6 → Média</p></li><li><p>7 a 10 → Alta</p></li></ul><hr><p>== Matriz de Risco FMEA</p><p>{| class="wikitable"<br>! Severidade \ Ocorrência<br>! Baixa (1-3)<br>! Média (4-6)</p>
+! Alta (7-10)
+--
+Crítica (9-10)
+F20, F24
+F1, F5, F8, F13
+-
+-
+Alta (7-8)
+F9, F14, F17, F22
+F2, F3, F4, F6, F7, F10, F11, F12, F16, F18, F19, F21, F23
+-
+-
+Média (4-6)
+-
+F25
+-
+-
+Baixa (1-3)
+-
+-
+-
+}
+
+<hr><p>== Interpretação da Matriz</p><p>=== Riscos Críticos</p><p>As falhas classificadas como críticas possuem alto impacto para o usuário e podem comprometer diretamente o controle da administração de medicamentos dos idosos.</p><p>Principais riscos críticos identificados:</p><ul><li><p>F5 – Horário inválido aceito</p></li><li><p>F8 – Dose não registrada</p></li><li><p>F13 – Notificação não enviada</p></li><li><p>F20 – Histórico exibe medicamento errado</p></li><li><p>F24 – Usuário sem permissão acessa histórico</p></li></ul><hr><p>=== Riscos Altos</p><p>As falhas de risco alto afetam diretamente a confiabilidade e funcionamento do sistema, exigindo testes frequentes de validação, integração e persistência.</p><hr><p>=== Riscos Médios</p><p>As falhas médias possuem impacto reduzido, porém devem ser monitoradas para evitar degradação da experiência do usuário.</p><hr><p>== Prioridade de Tratamento</p><p>As falhas com maior prioridade de tratamento são:</p><ul><li><p>F5</p></li><li><p>F8</p></li><li><p>F12</p></li><li><p>F18</p></li><li><p>F23</p></li></ul><p>Devido aos maiores índices de RPN encontrados durante a análise FMEA.</p></body></html><!--EndFragment-->
+</body>
+</html>
 
