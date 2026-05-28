@@ -6,7 +6,7 @@
 
 ---
 
-## 📥 Requisição (Request)
+## Requisição (Request)
 
 ### Headers
 | Key | Value | Descrição |
@@ -21,7 +21,7 @@
   "observacoesMedicas": "string (opcional)"
 }
 ```
-📤 Respostas Cadastradas (Responses)
+ Respostas Cadastradas (Responses)
 201 — Created (Sucesso no Cadastro)
 Retornado quando todos os dados atendem aos critérios de aceitação do sistema (RF1).
 
