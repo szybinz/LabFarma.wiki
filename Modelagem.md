@@ -1,12 +1,12 @@
 # Modelagem de Casos de Teste
 
-Esta página centraliza o índice de engenharia de testes do projeto, utilizando técnicas de teste de caixa-preta para cobrir os Requisitos Funcionais (Aceite) e mitigar os riscos técnicos levantados na FMEA (Controle de Falha).
+Esta página centraliza o índice de engenharia de testes do projeto, utilizando técnicas de teste de caixa-preta para cobrir os Requisitos Funcionais e mitigar os riscos técnicos levantados na FMEA.
 
 ---
 
-## 📂 Índice de Casos de Teste Individuais
+## Índice de Casos de Teste Individuais
 
-### 🔄 1. Partição de Equivalência (10 Testes)
+### 1. Partição de Equivalência (10 Testes)
 * [CT-01 - Validação de Idade Válida no Cadastro (Aceite)](CT-01)
 * [CT-02 - Cadastro de Nome com Caracteres Alfabéticos (Aceite)](CT-02)
 * [CT-03 - Vinculação de Medicamento com ID Existente (Aceite)](CT-03)
@@ -18,7 +18,7 @@ Esta página centraliza o índice de engenharia de testes do projeto, utilizando
 * [CTF-04 - Rejeição de Evento sem Cuidador Autenticado (Controle F11)](CTF-04)
 * [CTF-05 - Barrar Edição de Registro de Histórico Fechado (Controle F15)](CTF-05)
 
-### 📈 2. Análise de Valor de Borda (10 Testes)
+### 2. Análise de Valor de Borda (10 Testes)
 * [CT-06 - Cadastro de Idoso no Limite Mínimo de Idade (Aceite)](CT-06)
 * [CT-07 - Cadastro de Nome de Idoso no Limite Máximo de Caracteres (Aceite)](CT-07)
 * [CT-08 - Configuração de Dosagem no Limite Mínimo Permitido (Aceite)](CT-08)
@@ -30,7 +30,7 @@ Esta página centraliza o índice de engenharia de testes do projeto, utilizando
 * [CTF-09 - Disparo de Alerta Exato no Limite de 1 Comprimido Restante (Controle F8)](CTF-09)
 * [CTF-10 - Resposta do Timeout da API Exatamente em 5000ms (Controle F25)](CTF-10)
 
-### 📊 3. Tabela de Decisão (10 Testes)
+### 3. Tabela de Decisão (10 Testes)
 * [CT-11 - Matriz de Permissão de Perfis de Usuário (Aceite R5)](CT-11)
 * [CT-12 - Regra de Ativação do Alerta Visual de Horário (Aceite R6)](CT-12)
 * [CT-13 - Liberação de Fluxo de Descarte de Medicamento Controlado (Aceite)](CT-13)
