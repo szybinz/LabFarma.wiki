@@ -48,6 +48,7 @@ Response Body (JSON):
   "timestamp": "2026-05-28T21:05:00.000Z"
 }
 ```
+Resumo Estatístico
 Total de Testes | Aprovados | Reprovados | Taxa de Sucesso
 -- | -- | -- | --
 4 | 4 | 0 | 100%
