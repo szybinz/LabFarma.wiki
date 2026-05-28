@@ -22,12 +22,4 @@ A suite de testes automatizados disparou as requisições contra o servidor loca
 
 Abaixo consta a saída oficial do executor de testes Mocha no terminal do VS Code, comprovando que o interpretador Node.js validou todas as asserções em 66ms sem nenhuma quebra de contrato:
 
-```bash
-  🧪 Testes de API - Endpoint: POST /cadastro
-    ✔ CT01 — Cadastro com dados válidos (Partição P3) (47ms)
-    ✔ CT02 — Erro de Email inválido
-    ✔ CT03 — Erro de Senha inválida
-    ✔ CT04 — Erro de Data de nascimento inválida (Partição P1)
-    ✔ CT05 — Erro de Idade insuficiente (Partição P2)
-
-  5 passing (66ms)
+<img width="500" height="222" alt="Screenshot 2026-05-28 164155" src="https://github.com/user-attachments/assets/53a3a19c-193b-4680-be8a-9c400cc356e0" />
