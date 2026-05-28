@@ -22,13 +22,16 @@ Para a validação automatizada das classes de Partição de Equivalência do en
   "dataNascimento": "2000-05-10"
 }
 
-pm.test("Status code deve ser 201", function () {
-    pm.response.to.have.status(201);
+--- 
+Aba Tests:
+
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
 });
 
-pm.test("Mensagem de sucesso", function () {
+pm.test("Mensagem de erro de idade", function () {
     var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("Registrado com sucesso");
+    pm.expect(json.mensagem).to.eql("Idade insuficiente");
 });
 
 Caso de Teste 02 — Erro de Email Inválido
