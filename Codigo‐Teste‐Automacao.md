@@ -1,59 +1,29 @@
-# Implementação dos Casos de Teste no Postman
+# Modelagem de Teste de API — Particionamento de Equivalência
 
-Para a validação automatizada das classes de Partição de Equivalência do endpoint `POST /cadastro`, os scripts de teste foram desenvolvidos diretamente na aba **Tests** do Postman, utilizando a sintaxe nativa da ferramenta baseada em JavaScript e na biblioteca Chai.
+**Endpoint:** `POST /api/idosos`  
+**Requisito Funcional:** RF1 - Cadastro de Idoso  
+**História de Usuário:** HU1  
+**Mitigação FMEA:** ID F2 (Campos vazios) e ID F3 (Dados inválidos)
+
+Esta página documenta a modelagem dos testes de caixa-preta para o endpoint de cadastro de idosos, utilizando a técnica de Particionamento de Equivalência para validar o campo de entrada `idade`.
+
+## Partições de Equivalência — Campo: Idade
+
+| Índice Partição | Classe de Equivalência / Descrição | Resultado Esperado | HTTP Status |
+| :--- | :--- | :--- | :--- |
+| **P1** | Idade inválida (Nula, vazia ou texto/caractere) | Erro: Idade inválida ou obrigatória | 400 Bad Request |
+| **P2** | Idade abaixo do limite lógico (Usuário com menos de 50 anos) | Erro: Idade fora do escopo (Idade mínima: 50) | 400 Bad Request |
+| **P3** | Idade válida (Usuário com idade maior ou igual a 50 anos) | Idoso registrado com sucesso | 201 Created |
 
 ---
 
-## 🛠️ Configuração Global da Requisição
-* **Método HTTP:** `POST`
-* **URL do Servidor Local:** `http://localhost:8080/cadastro`
-* **Headers:** * `Content-Type: application/json`
+## Casos de Teste Derivados
 
----
-
-## 💻 Mapeamento de Payloads e Scripts por Cenário
-
-### Caso de Teste 01 — Cadastro com Dados Válidos (Partição P3)
-* **Descrição:** Valida o comportamento do sistema ao receber dados de um usuário maior de 18 anos com e-mail e senha bem-formados.
-* **Corpo da Requisição (JSON Body):**
+### CT01 — Partição P1: Idade inválida (Texto)
+* **Objetivo:** Garantir que o sistema rejeite valores não numéricos no campo de idade (Mitigando risco F3).
+* **Payload de Envio (JSON):**
 ```json
 {
-  "email": "usuario@email.com",
-  "senha": "12345678",
-  "dataNascimento": "2000-05-10"
-} 
-```
-
-* **Scripts de Validação (Aba Tests):**
-```javascript
-pm.test("Status code deve ser 201", function () {
-    pm.response.to.have.status(201);
-});
-
-pm.test("Validar mensagem de sucesso", function () {
-    var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("Registrado com sucesso");
-}); 
-```
-### Caso de Teste 02 — Erro de Email Inválido
-**Descrição:** Garante que o sistema barra cadastros cujo e-mail não possua a estrutura padrão (falta de caractere @).
-
-Corpo da Requisição (JSON Body):
-```json
-{
-  "email": "usuarioemail.com",
-  "senha": "12345678",
-  "dataNascimento": "2000-05-10"
+  "nome": "Antero da Silva",
+  "idade": "noventa"
 }
-```
-* **Scripts de Validação (Aba Tests):**
-```javascript
-pm.test("Status code deve ser 400", function () {
-    pm.response.to.have.status(400);
-});
-
-pm.test("Validar mensagem de erro de email", function () {
-    var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("Email inválido");
-});
-```
