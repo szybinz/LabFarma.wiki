@@ -35,3 +35,24 @@ pm.test("Validar mensagem de sucesso", function () {
     pm.expect(json.mensagem).to.eql("Registrado com sucesso");
 }); 
 ```
+Caso de Teste 02 — Erro de Email Inválido
+Descrição: Garante que o sistema barra cadastros cujo e-mail não possua a estrutura padrão (falta de caractere @).
+
+Corpo da Requisição (JSON Body):
+```json
+{
+  "email": "usuarioemail.com",
+  "senha": "12345678",
+  "dataNascimento": "2000-05-10"
+}
+```
+Scripts de Validação (Aba Tests):
+
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Validar mensagem de erro de email", function () {
+    var json = pm.response.json();
+    pm.expect(json.mensagem).to.eql("Email inválido");
+});
