@@ -61,6 +61,7 @@ Request Body (JSON):
   "nome": "Cláudio Ferreira",
   "idade": 51
 }
+```
 Scripts de Validação:
 
 ```JavaScript
