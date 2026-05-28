@@ -68,11 +68,6 @@ Request Body (JSON):
   "nome": "Roberto Silva",
   "idade": "noventa"
 }
-JSON
-{
-  "nome": "Roberto Silva",
-  "idade": "noventa"
-}
 ```
 Scripts (Postman - Tests):
 
