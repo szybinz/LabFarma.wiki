@@ -2,7 +2,7 @@
 
 Esta página apresenta a **Matriz de Rastreabilidade** do sistema de Controle de Administração de Medicamentos para Idosos. O objetivo desta matriz é garantir o monitoramento completo do ciclo de vida do software, correlacionando os Requisitos (R) e os Modos de Falha (F) aos seus respectivos Testes de Aceite (T) e Testes de Controle de Falha (TF).
 
-### 📋 Legenda dos Estados dos Testes
+### Legenda dos Estados dos Testes
 * **P:** Pendente (Planejado, mas sem código inicial)
 * **C:** Em construção (Desenvolvimento do script de teste em andamento)
 * **I:** Implementado (Teste escrito e pronto para rodar)
@@ -12,7 +12,7 @@ Esta página apresenta a **Matriz de Rastreabilidade** do sistema de Controle de
 
 ---
 
-## 📌 Especificação de Requisitos Monitorados (R1 a R8)
+## Especificação de Requisitos Monitorados (R1 a R8)
 
 A matriz cobre os fluxos principais mapeados nos Requisitos Funcionais do sistema:
 
@@ -27,7 +27,7 @@ A matriz cobre os fluxos principais mapeados nos Requisitos Funcionais do sistem
 
 ---
 
-## 📊 Matriz de Rastreabilidade
+## Matriz de Rastreabilidade
 
 *Nota: Para garantir uma exibição perfeita e sem quebras de layout na Wiki do GitHub, a matriz foi dividida em duas seções horizontais (Cobertura de Requisitos e Cobertura de Falhas).*
 
