@@ -48,5 +48,6 @@ Response Body (JSON):
     "dataCadastro": "2026-05-28T21:31:00.000Z"
   }
 }
-```Total de Testes	Aprovados	Reprovados	Taxa de Sucesso
+```
+Total de Testes	Aprovados	Reprovados	Taxa de Sucesso
 3	3	0	100%
