@@ -35,7 +35,7 @@ pm.test("Validar mensagem de sucesso", function () {
     pm.expect(json.mensagem).to.eql("Registrado com sucesso");
 }); 
 ```
-###Caso de Teste 02 — Erro de Email Inválido
+### Caso de Teste 02 — Erro de Email Inválido
 **Descrição:** Garante que o sistema barra cadastros cujo e-mail não possua a estrutura padrão (falta de caractere @).
 
 Corpo da Requisição (JSON Body):
