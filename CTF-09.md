@@ -16,9 +16,9 @@
 3. Consultar o painel de logs e o endpoint de notificações do sistema.
 
 ### Dados de Entrada
-* **Borda Fora do Alerta (Acima do limite crítico):** Quantidade em estoque igual a `2` unidades.
-* **Borda Exata do Alerta (No limite exato de corte):** Quantidade em estoque cai para `1` unidade.
-* **Borda Crítica de Alerta (Abaixo do limite):** Quantidade em estoque zera para `0` unidades.
+* **Borda Fora do Alerta - Acima do limite crítico:** Quantidade em estoque igual a `2` unidades.
+* **Borda Exata do Alerta - No limite exato de corte:** Quantidade em estoque cai para `1` unidade.
+* **Borda Crítica de Alerta - Abaixo do limite:** Quantidade em estoque zera para `0` unidades.
 
 ### Resultado Esperado
 * **Para a entrada de 2 unidades:** O sistema permanece em estado normal de estoque e nenhuma notificação é disparada.
