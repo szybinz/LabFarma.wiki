@@ -6,7 +6,7 @@ Para consultar o mapeamento completo de Severidade, Ocorrência e Detecção que
 
 ---
 
-## 🛠️ Ações de Controle Baseadas em Testes
+## Ações de Controle Baseadas em Testes
 
 Abaixo estão detalhadas as ações de controle automatizadas e estruturadas para cada um dos 25 modos de falha mapeados no projeto.
 
