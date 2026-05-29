@@ -4,14 +4,14 @@ Esta página documenta os Requisitos Funcionais que descrevem as regras de negó
 
 ---
 
-## 📋 RF1 - Cadastro de Idoso
+## RF1 - Cadastro de Idoso
 * **Classificação:** Funcional
 * **Referências:** HU1, RN1
 
 ### Descrição
 O sistema deve permitir o cadastro de idosos contendo informações básicas, como nome, idade e observações médicas.
 
-### 📌 Critério de Aceitação
+### Critério de Aceitação
 | Cenário | Cadastro de idoso com sucesso |
 | :--- | :--- |
 | **Dado que** | O usuário está na tela de cadastro de idoso |
@@ -21,14 +21,14 @@ O sistema deve permitir o cadastro de idosos contendo informações básicas, co
 
 ---
 
-## 📋 RF2 - Cadastro de Medicamentos
+## RF2 - Cadastro de Medicamentos
 * **Classificação:** Funcional
 * **Referências:** HU2, RN2, RN5
 
 ### Descrição
 O sistema deve permitir o cadastro de medicamentos associados a um idoso, incluindo nome do medicamento, dose e horário de administração.
 
-### 📌 Critério de Aceitação
+### Critério de Aceitação
 | Cenário | Cadastro de medicamento |
 | :--- | :--- |
 | **Dado que** | Um idoso está cadastrado no sistema |
@@ -37,14 +37,14 @@ O sistema deve permitir o cadastro de medicamentos associados a um idoso, inclui
 
 ---
 
-## 📋 RF3 - Registro de Administração de Medicamento
+## RF3 - Registro de Administração de Medicamento
 * **Classificação:** Funcional
 * **Referências:** HU3, RN3, RN4
 
 ### Descrição
 O sistema deve permitir que o usuário registre quando um medicamento foi administrado ao idoso.
 
-### 📌 Critério de Aceitação
+### Critério de Aceitação
 | Cenário | Registrar medicamento como tomado |
 | :--- | :--- |
 | **Dado que** | Existe um medicamento cadastrado |
@@ -53,14 +53,14 @@ O sistema deve permitir que o usuário registre quando um medicamento foi admini
 
 ---
 
-## 📋 RF4 - Visualização de Histórico de Medicamentos
+## RF4 - Visualização de Histórico de Medicamentos
 * **Classificação:** Funcional
 * **Referências:** HU4, RN6
 
 ### Descrição
 O sistema deve permitir a visualização do histórico de medicamentos administrados para cada idoso cadastrado.
 
-### 📌 Critério de Aceitação
+### Critério de Aceitação
 | Cenário | Visualizar histórico |
 | :--- | :--- |
 | **Dado que** | Existem registros de medicamentos administrados |
@@ -69,14 +69,14 @@ O sistema deve permitir a visualização do histórico de medicamentos administr
 
 ---
 
-## 📋 RF5 - Controle de Nível de Acesso (Perfis de Usuário)
+## RF5 - Controle de Nível de Acesso (Perfis de Usuário)
 * **Classificação:** Funcional
 * **Referências:** HU5, RN7
 
 ### Descrição
 O sistema deve restringir as funcionalidades de alteração cadastral para administradores/supervisores, permitindo que usuários do tipo "Cuidador" apenas registrem as aplicações das doses.
 
-### 📌 Critério de Aceitação
+### Critério de Aceitação
 | Cenário | Bloqueio de acesso a funções administrativas por cuidadores |
 | :--- | :--- |
 | **Dado que** | O usuário está logado com o perfil de "Cuidador" |
@@ -85,14 +85,14 @@ O sistema deve restringir as funcionalidades de alteração cadastral para admin
 
 ---
 
-## 📋 RF6 - Sistema de Alertas e Notificações de Horário
+## RF6 - Sistema de Alertas e Notificações de Horário
 * **Classificação:** Funcional
 * **Referências:** HU6, RN8
 
 ### Descrição
 O sistema deve emitir um alerta visual/notificação na tela principal quando um medicamento estiver dentro da janela de horário de administração pendente.
 
-### 📌 Critério de Aceitação
+### Critério de Aceitação
 | Cenário | Disparo de alerta de medicação pendente |
 | :--- | :--- |
 | **Dado que** | Existe um medicamento agendado para o horário atual |
@@ -101,14 +101,14 @@ O sistema deve emitir um alerta visual/notificação na tela principal quando um
 
 ---
 
-## 📋 RF7 - Exportação de Relatório Médico
+## RF7 - Exportação de Relatório Médico
 * **Classificação:** Funcional
 * **Referências:** HU7, RN9
 
 ### Descrição
 O sistema deve permitir a exportação em formato PDF do histórico completo de medicações de um idoso para que possa ser apresentado em consultas médicas.
 
-### 📌 Critério de Aceitação
+### Critério de Aceitação
 | Cenário | Exportação de relatório com sucesso |
 | :--- | :--- |
 | **Dado que** | O usuário está na página de histórico de um idoso específico |
@@ -117,14 +117,14 @@ O sistema deve permitir a exportação em formato PDF do histórico completo de 
 
 ---
 
-## 📋 RF8 - Alerta de Baixo Estoque de Medicamentos
+## RF8 - Alerta de Baixo Estoque de Medicamentos
 * **Classificação:** Funcional
 * **Referências:** HU8, RN10
 
 ### Descrição
 O sistema deve debitar a quantidade total de comprimidos/doses do estoque a cada confirmação de administração e alertar quando o medicamento estiver próximo do fim.
 
-### 📌 Critério de Aceitação
+### Critério de Aceitação
 | Cenário | Notificação de medicamento acabando |
 | :--- | :--- |
 | **Dado que** | Um medicamento possui 1 comprimido restante no estoque |
