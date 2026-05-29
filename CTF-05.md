@@ -1,99 +1,83 @@
-# Caso de Teste: CT-05
+# Caso de Teste: CTF-05
 
-| ID do Caso de Teste      | CT-05                                                   |
-| ------------------------ | ------------------------------------------------------- |
-| **Nome do Teste**        | Validação do Campo de Observações Médicas no Cadastro   |
-| **Referência FMEA / RF** | Requisito R1 (Cadastro de Idoso)                        |
-| **Técnica Utilizada**    | Partição de Equivalência                                |
-| **Tipo de Teste**        | Teste de Aceite                                         |
-
----
-
-### Pré-condições
-
-- Usuário autenticado e com a tela de cadastro de idoso aberta.
-- Os campos obrigatórios "Nome" e "Idade" já estão preenchidos com valores válidos.
-
-### Passos de Execução
-
-1. No campo "Observações Médicas", inserir o valor correspondente a cada classe de teste.
-2. Manter os demais campos obrigatórios com valores válidos.
-3. Clicar em "Salvar" para cada tentativa.
-
-### Dados de Entrada
-
-- **Classe Válida (Representante):** `"Hipertenso, faz uso contínuo de Losartana."` (Texto alfanumérico dentro do limite)
-- **Classe Inválida 1 (Campo vazio — campo opcional sem valor padrão):** *(ausente na requisição)*
-- **Classe Inválida 2 (Tamanho excessivo):** String com mais de `500` caracteres
-- **Classe Válida 2 (Campo opcional preenchido com texto curto):** `"Nenhuma observação."`
-
-### Resultado Esperado
-
-- Para a **Classe Válida 1 e 2**, o sistema deve salvar o idoso com sucesso e exibir a confirmação de cadastro.
-- Para a **Classe Inválida 1** (campo ausente), o sistema deve aceitar normalmente caso o campo seja opcional, ou retornar erro de validação caso seja obrigatório na regra de negócio.
-- Para a **Classe Inválida 2** (texto excessivo), o backend deve rejeitar a requisição com mensagem indicando o limite máximo de caracteres permitido.
+| ID do Caso de Teste      | CTF-05                                                        |
+| ------------------------ | ------------------------------------------------------------- |
+| **Nome do Teste**        | Bloqueio de Cadastro Duplicado de Idoso                       |
+| **Referência FMEA / RF** | Requisito R1 / Falha F8 (Cadastro duplicado não impedido)     |
+| **Técnica Utilizada**    | Partição de Equivalência                                      |
+| **Tipo de Teste**        | Controle de Falha                                             |
 
 ---
 
-## Detalhamento dos Casos de Teste para API (JSON Payloads)
+###  Pré-condições
 
-Para validar as classes descritas acima no endpoint `POST /api/idosos`, são derivados os seguintes cenários de requisição:
+- Usuário autenticado na tela de cadastro de idoso.
+- Já existe no banco de dados um idoso previamente cadastrado com o nome **"José Antônio da Silva"** e idade **75**.
 
-### CT05.1 — Classe Válida 1 (Observação com conteúdo completo)
+###  Passos de Execução
 
-- **Objetivo:** Inserir um texto de observação médica dentro do limite permitido.
+1. Tentar cadastrar um novo idoso com os dados de cada classe de teste abaixo.
+2. Clicar em "Salvar" para cada tentativa.
+3. Verificar a resposta do sistema para cada cenário.
+
+###  Dados de Entrada
+
+- **Classe Válida (Novo cadastro único):** Nome `"Maria das Graças Oliveira"`, Idade `70` — dados inexistentes no banco.
+- **Classe Inválida 1 (Duplicata exata):** Nome `"José Antônio da Silva"`, Idade `75` — idêntico ao já cadastrado.
+- **Classe Inválida 2 (Nome duplicado, idade diferente):** Nome `"José Antônio da Silva"`, Idade `80` — mesmo nome com idade diferente.
+
+###  Resultado Esperado
+
+- Para a **Classe Válida**, o sistema deve salvar o novo idoso com sucesso e exibir confirmação.
+- Para as **Classes Inválidas**, o backend deve impedir o cadastro e retornar mensagem de erro informando que o idoso já está registrado no sistema, evitando a falha F8 (duplicidade não controlada).
+
+---
+
+##  Detalhamento dos Casos de Teste para API (JSON Payloads)
+
+Endpoint: `POST /api/idosos`
+
+### CTF05.1 — Classe Válida (Cadastro único — Sucesso)
+
+- **Objetivo:** Confirmar que um novo idoso com dados únicos é aceito normalmente.
 - **Request Body (JSON):**
 
 ```json
 {
-  "nome": "Ana Paula Ferreira",
-  "idade": 68,
-  "observacoesMedicas": "Hipertenso, faz uso contínuo de Losartana."
+  "nome": "Maria das Graças Oliveira",
+  "idade": 70,
+  "observacoesMedicas": "Diabética controlada."
 }
 ```
 
 **Resultado Esperado do Backend:** `HTTP 201 Created` — Idoso cadastrado com sucesso.
 
-### CT05.2 — Classe Válida 2 (Observação curta)
+### CTF05.2 — Classe Inválida 1 (Duplicata exata — Bloqueio)
 
-- **Objetivo:** Inserir um texto mínimo no campo de observações.
+- **Objetivo:** Verificar se o sistema rejeita o cadastro de um idoso cujo nome e idade já existem no banco.
 - **Request Body (JSON):**
 
 ```json
 {
-  "nome": "Ana Paula Ferreira",
-  "idade": 68,
-  "observacoesMedicas": "Nenhuma observação."
+  "nome": "José Antônio da Silva",
+  "idade": 75,
+  "observacoesMedicas": "Cardiopata."
 }
 ```
 
-**Resultado Esperado do Backend:** `HTTP 201 Created` — Idoso cadastrado com sucesso.
+**Resultado Esperado do Backend:** `HTTP 409 Conflict` — Idoso com esses dados já está cadastrado no sistema.
 
-### CT05.3 — Classe Inválida 1 (Campo ausente)
+### CTF05.3 — Classe Inválida 2 (Nome duplicado com idade diferente — Bloqueio)
 
-- **Objetivo:** Enviar requisição sem o campo de observações para verificar se é tratado corretamente.
+- **Objetivo:** Verificar se o sistema rejeita ou alerta sobre cadastro com nome já existente, independente da idade.
 - **Request Body (JSON):**
 
 ```json
 {
-  "nome": "Ana Paula Ferreira",
-  "idade": 68
+  "nome": "José Antônio da Silva",
+  "idade": 80,
+  "observacoesMedicas": "Novo paciente."
 }
 ```
 
-**Resultado Esperado do Backend:** `HTTP 201 Created` (se campo opcional) ou `HTTP 400 Bad Request` (se campo obrigatório) — conforme regra de negócio definida.
-
-### CT05.4 — Classe Inválida 2 (Texto acima do limite)
-
-- **Objetivo:** Enviar uma string com mais de 500 caracteres para verificar a rejeição por tamanho.
-- **Request Body (JSON):**
-
-```json
-{
-  "nome": "Ana Paula Ferreira",
-  "idade": 68,
-  "observacoesMedicas": " Teste genérico de caracteres - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
-}
-```
-
-**Resultado Esperado do Backend:** `HTTP 400 Bad Request` — O campo de observações excede o limite de caracteres permitido.
+**Resultado Esperado do Backend:** `HTTP 409 Conflict` ou `HTTP 422 Unprocessable Entity` — Sistema alerta que o nome já existe no cadastro, prevenindo possível duplicidade e solicitando confirmação ou dados adicionais de distinção.
