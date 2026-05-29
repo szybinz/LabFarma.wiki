@@ -9,7 +9,7 @@ Este relatório consolida os resultados obtidos a partir da execução automatiz
 
 ---
 
-## 📊 Tabela Resumo dos Resultados
+## Tabela Resumo dos Resultados
 
 | ID | Caso de Teste / Cenário | Resultado Esperado | Resultado Obtido | Status |
 | :--- | :--- | :--- | :--- | :--- |
@@ -19,7 +19,7 @@ Este relatório consolida os resultados obtidos a partir da execução automatiz
 
 ---
 
-## 🔍 Evidências de Execução (Responses obtidos do Backend)
+## Evidências de Execução (Responses obtidos do Backend)
 
 ### Evidência CT06.1 — Idade 49 Anos (Bloqueio)
 * **Status Retornado:** `400 Bad Request`
