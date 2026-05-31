@@ -27,3 +27,33 @@ Esta página documenta a modelagem dos testes de caixa-preta para o endpoint de 
   "nome": "Antero da Silva",
   "idade": "noventa"
 }
+```
+Resultado Esperado: Código HTTP 400 Bad Request com o identificador de erro IDADE_INVALIDA.
+
+CT02 — Partição P2: Idade abaixo do limite (49 anos)
+Responsável: Aluno 3
+
+Objetivo: Aplicar a Análise de Valor de Borda imediatamente abaixo do limite de corte de 50 anos.
+
+Payload de Envio (JSON):
+```json
+{
+  "nome": "Carlos Alberto",
+  "idade": 49
+}
+```
+Resultado Esperado: Código HTTP 400 Bad Request com o identificador de erro IDADE_FORA_DO_ESCOPO.
+
+CT03 — Partição P3: Idade no limite exato de corte (50 anos)
+Responsável: Aluno 3
+
+Objetivo: Aplicar a Análise de Valor de Borda no limite exato de aceitação do sistema.
+
+Payload de Envio (JSON):
+```json
+{
+  "nome": "Carlos Alberto",
+  "idade": 50
+}
+```
+Resultado Esperado: Código HTTP 201 Created com a mensagem "Idoso cadastrado com sucesso".
