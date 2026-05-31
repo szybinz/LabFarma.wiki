@@ -101,3 +101,24 @@ E fecha o navegador
 ```
 
 ## 3.Relatório de Execução de Testes — UI Idosos
+
+Ambiente de Testes
+Ferramenta: Robot Framework + SeleniumLibrary
+
+Navegador: Google Chrome
+
+URL: http://localhost:3000/idosos
+
+Data de execução: 31/05/2026
+
+Caso de Teste | Resultado Esperado | Resultado Obtido | Status
+-- | -- | -- | --
+CT01 | Idoso cadastrado com sucesso | Idoso cadastrado com sucesso | Aprovado 🟢
+CT02 | O nome do idoso é obrigatório. | O nome do idoso é obrigatório. | Aprovado 🟢
+CT03 | Idade inválida ou fora do escopo permitido. | Idade inválida ou fora do escopo permitido. | Aprovado 🟢
+CT04 | Sistema exclusivo para idosos (Idade mínima: 50 anos). | Sistema exclusivo para idosos (Idade mínima: 50 anos). | Aprovado 🟢
+
+Arquivos de Evidência da Execução
+
+Resumo
+Total de testes: 4 | Aprovados: 4 | Reprovados: 0
