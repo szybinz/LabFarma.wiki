@@ -3,7 +3,7 @@
 | ID do Caso de Teste | CTF-01 |
 | :--- | :--- |
 | **Nome do Teste** | Bloqueio de Horário em Formato Inválido |
-| **Referência FMEA / RF** | Requisito R3 / Falha F5 (Horário inválido aceito) |
+| **Referência FMEA / RF** | Requisito R2 / Modo de Falha Crítico F5 (Horário inválido é aceito)|
 | **Técnica Utilizada** | Partição de Equivalência |
 | **Tipo de Teste** | Controle de Falha |
 
