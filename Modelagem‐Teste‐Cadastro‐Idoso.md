@@ -123,9 +123,10 @@ CT04 | Sistema exclusivo para idosos (Idade mínima: 50 anos). | Sistema exclusi
 ### Arquivos de Evidência da Execução
 
 Arquivo | Descrição | Link
-[log.html](https://github.com/user-attachments/files/28446426/log.html)
-[output.xml](https://github.com/user-attachments/files/28446427/output.xml)
-[report.html](https://github.com/user-attachments/files/28446428/report.html)
+-- | -- | -- 
+log.html | Log detalhado da execução dos testes | [log.html](https://github.com/user-attachments/files/28446426/log.html)
+output.xml | Resultado bruto da execução dos testes | [output.xml](https://github.com/user-attachments/files/28446427/output.xml)
+report.html | Resumo executivo da execução dos testes | [report.html](https://github.com/user-attachments/files/28446428/report.html)
 
 
 ### Comando de execução utilizado
