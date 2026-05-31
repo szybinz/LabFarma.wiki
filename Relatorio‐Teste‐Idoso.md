@@ -1,9 +1,9 @@
-# Relatório de Execução de Testes — API Cadastro de Idoso
+# Relatório de Execução de testes — API Cadastro de idoso
 
-**Endpoint Testado:** `POST /api/idosos`  
-**Ferramenta de Execução:** Postman v10  
+**Endpoint testado:** `POST /api/idosos`  
+**Ferramenta de execução:** Postman v10  
 **Ambiente:** Local (localhost:8080)  
-**Data da Execução:** 28/05/2026  
+**Data da execução:** 28/05/2026  
 
 Este relatório consolida os resultados obtidos a partir da execução automatizada da suíte de testes estruturada para validar o Requisito Funcional RF1 (Cadastro de Idoso).
 
@@ -11,7 +11,7 @@ Este relatório consolida os resultados obtidos a partir da execução automatiz
 
 ## Tabela Resumo dos Resultados
 
-| ID | Caso de Teste / Cenário | Resultado Esperado | Resultado Obtido | Status |
+| ID | Caso de teste / Cenário | Resultado esperado | Resultado obtido | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | **CT01.1** | Cadastro com dados válidos | HTTP 201 - Sucesso no cadastro | HTTP 201 - Sucesso no cadastro |  Aprovado |
 | **CT01.2** | Nome enviado vazio (Mitigação F2) | HTTP 400 - Erro de Nome Obrigatório | HTTP 400 - Erro de Nome Obrigatório |  Aprovado |
@@ -20,7 +20,7 @@ Este relatório consolida os resultados obtidos a partir da execução automatiz
 
 ---
 
-## 🔍 Evidências de Execução (Responses obtidos do Backend)
+## Evidências de Execução (Responses obtidos do Backend)
 
 ### Evidência CT01.1 — Cadastro Realizado com Sucesso
 * **Status Retornado:** `201 Created`
