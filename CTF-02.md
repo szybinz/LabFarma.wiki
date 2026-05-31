@@ -3,7 +3,7 @@
 | ID do Caso de Teste | CTF-02 |
 | :--- | :--- |
 | **Nome do Teste** | Tratamento de Injeção de Scripts XSS no Nome |
-| **Referência FMEA / RF** | Requisito R1 / Falha F2 (Campos sem sanitização) |
+| **Referência FMEA / RF** | Requisito R1 / Falha F22 (Campos sem sanitização) |
 | **Técnica Utilizada** | Partição de Equivalência |
 | **Tipo de Teste** | Controle de Falha |
 
