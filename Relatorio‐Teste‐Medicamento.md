@@ -16,21 +16,21 @@ CT08.3 | Dosagem na Borda Válida Mínima (1) | HTTP 201 - Sucesso no cadastro |
 
 Evidências de Execução (Responses obtidos do Backend)
 
-Evidência CT08.1 — Dosagem -1 (Bloqueio)
+### Evidência CT08.1 — Dosagem -1 (Bloqueio)
 
 Status Retornado: 400 Bad Request
 
 Response Body (JSON):
 <img width="959" height="761" alt="Screenshot 2026-05-31 191701" src="https://github.com/user-attachments/assets/fd8374c3-5317-4676-9705-e71c2e3e6c14" />
 
-Evidência CT08.2 — Dosagem 0 (Bloqueio Limite)
+### Evidência CT08.2 — Dosagem 0 (Bloqueio Limite)
 
 Status Retornado: 400 Bad Request
 
 Response Body (JSON):
 <img width="958" height="762" alt="Screenshot 2026-05-31 191750" src="https://github.com/user-attachments/assets/eda4d297-6af5-4d2b-a46a-802d3b06271e" />
 
-Evidência CT08.3 — Dosagem 1 (Sucesso mínimo)
+### Evidência CT08.3 — Dosagem 1 (Sucesso mínimo)
 
 Status Retornado: 201 Created
 
