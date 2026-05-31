@@ -8,19 +8,25 @@
 | **Tipo de Teste** | Teste de Controle / Segurança |
 
 ### Pré-condições
-* API do LabFarma em execução com as rotas de eventos protegidas por Token JWT.
-* O payload da requisição de inserção de dose contém dados de estrutura corretos.
+* Usuário autenticado e na tela de registro de dose.
+
+* Medicamento e Idoso válidos já selecionados no formulário.
 
 ### Passos de Execução
-1. Enviar uma requisição de registro de dose via API contendo as credenciais de autenticação baseadas em cada classe.
-2. Disparar a chamada HTTP POST para o endpoint `/api/v1/doses`.
-3. Validar a resposta do servidor e o status HTTP retornado.
+* No campo "Quantidade de Dose", inserir o valor correspondente a cada classe de teste.
+
+* Clicar em "Salvar" para cada tentativa
 
 ### Dados de Entrada
-* **Classe Válida (Token Ativo):** Requisição acompanhada do cabeçalho válido `Authorization: Bearer [token_valido_cuidador]`.
-* **Classe Inválida 1 (Token Ausente):** Enviar a requisição sem o cabeçalho de autorização *(ausente na requisição)*.
-* **Classe Inválida 2 (Token Expirado/Inválido):** Inserir uma string corrompida ou expirada no cabeçalho JWT.
+* Classe Válida (Representante): 2 (Número inteiro positivo plausível)
+
+* Classe Inválida 1 (Campo vazio):   (Omitir o valor da dose)
+
+* Classe Inválida 2 (Valor excessivo/estourado): 999999
 
 ### Resultado Esperado
-* **Para a Classe Válida:** O backend processa o registro de dose com sucesso e retorna o status HTTP `201 Created`.
-* **Para as Classes Inválidas 1 e 2:** O middleware de segurança do backend intercepta a chamada, bloqueia qualquer alteração no banco de dados e retorna o erro com o status HTTP `401 Unauthorized`.
+* Para a Classe Válida: O sistema deve salvar o registro de dose com sucesso e exibir a confirmação.
+
+* Para a Classe Inválida 1: O sistema deve impedir o salvamento por se tratar de um campo obrigatório, exibindo erro de validação.
+
+* Para a Classe Inválida 2: O backend deve rejeitar a requisição com mensagem indicando que o valor ultrapassa o limite máximo permitido por administração.
