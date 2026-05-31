@@ -16,13 +16,13 @@ Request Body (JSON):
   "dosagem": 850,
   "horario": "12:00"
 }
+```
 
 Scripts (Postman - Tests):
-```JavaScript
+```javascript
 pm.test("Status code deve ser 201 Created", function () {
     pm.response.to.have.status(201);
 });
-
 pm.test("Validar estrutura de sucesso do LabFarma", function () {
     var json = pm.response.json();
     pm.expect(json.status).to.eql("sucesso");
