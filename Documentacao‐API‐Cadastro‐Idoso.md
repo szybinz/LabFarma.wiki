@@ -1,4 +1,4 @@
-# Documentação da API — Cadastro de Idoso
+# Documentação da API — Cadastro de idoso
 
 **Endpoint:** `POST /api/idosos`  
 **Descrição:** Rota responsável por realizar o cadastro e a validação inicial de pacientes idosos no sistema LabFarma.
@@ -13,7 +13,7 @@
 | :--- | :--- | :--- |
 | `Content-Type` | `application/json` | Obrigatório para o envio de dados em JSON |
 
-### Corpo da Requisição (Body - JSON)
+### Corpo da requisição (Body - JSON)
 ```json
 {
   "nome": "string (obrigatório)",
@@ -21,7 +21,7 @@
   "observacoesMedicas": "string (opcional)"
 }
 ```
- Respostas Cadastradas (Responses)
+ Respostas cadastradas (Responses)
 201 — Created (Sucesso no Cadastro)
 Retornado quando todos os dados atendem aos critérios de aceitação do sistema (RF1).
 
@@ -49,7 +49,7 @@ Retornado quando o campo nome é enviado vazio ou nulo.
   "timestamp": "2026-05-28T21:05:00.000Z"
 }
 ```
-400 — Bad Request (Idade Inválida/Texto - Mitigação F3)
+400 — Bad Request (Idade inválida/Texto - Mitigação F3)
 Retornado quando o formato enviado no campo idade não for um número inteiro.
 
 ```JSON
