@@ -10,7 +10,7 @@ Headers
 
 Key | Value | Descrição
 -- | -- | --
-Content-Type | application/json | Obrigatório para o envio de dados em JSON
+```Content-Type``` | ```application/json``` | ```Obrigatório para o envio de dados em JSON```
 
 Corpo da Requisição (Body - JSON)
 ```json
