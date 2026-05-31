@@ -23,16 +23,25 @@ Este relatório consolida os resultados obtidos a partir da execução automatiz
 ### Evidência CT03.1 — Associação Válida (Sucesso)
 **Status Retornado:** 201 sucesso
 **Response Body (JSON):**
+<img width="957" height="725" alt="Screenshot 2026-05-31 194455" src="https://github.com/user-attachments/assets/1c6336be-8d2b-43a4-bb0a-a44b7ccaf29e" />
 
 ### Evidência CT03.2 —  Horário de Administração Ausente (Bloqueio)
 Status Retornado: 400 bad request
+<img width="964" height="732" alt="Screenshot 2026-05-31 194550" src="https://github.com/user-attachments/assets/c43ed181-0904-4a74-abf7-13c999421085" />
 
 **Response Body (JSON):**
 
 ### Evidência CT03.3 — ID do Idoso Ausente (Bloqueio)
 **Status Retornado:** 400 bad request
 **Response Body (JSON):**
+<img width="956" height="730" alt="Screenshot 2026-05-31 194533" src="https://github.com/user-attachments/assets/bd54ec8c-089a-45a6-8885-b3696e73f6b0" />
 
 ### Evidência CT03.4 — CT04.3 — ID do Idoso inexistente (Bloqueio)
 **Status Retornado:** 400 bad request
 **Response Body (JSON):**
+<img width="951" height="733" alt="Screenshot 2026-05-31 194433" src="https://github.com/user-attachments/assets/d1da6b28-3ed0-4558-b010-915582cf4260" />
+
+Resumo Estatístico
+Total de Testes | Aprovados | Reprovados | Taxa de Sucesso
+-- | -- | -- | --
+4 | 3 | 1 | 75%
