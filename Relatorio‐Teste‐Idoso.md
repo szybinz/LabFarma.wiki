@@ -31,14 +31,8 @@ Evidência CT01.2 — Validação de Nome Obrigatório
 Status Retornado: 400 Bad Request
 
 Response Body (JSON):
-```json
-{
-  "status": "erro",
-  "mensagem": "O nome do idoso é obrigatório.",
-  "codigoErro": "NOME_OBRIGATORIO",
-  "timestamp": "2026-05-28T21:05:00.000Z"
-}
-```
+<img width="963" height="767" alt="Screenshot 2026-05-31 185456" src="https://github.com/user-attachments/assets/20f2f63e-b05c-4e87-aca8-11924d255d4f" />
+
 Resumo Estatístico
 Total de Testes | Aprovados | Reprovados | Taxa de Sucesso
 -- | -- | -- | --
