@@ -15,7 +15,9 @@ CT08.2 | Dosagem na Borda Inválida Limite (0) | HTTP 400 - Erro de Dosagem Inv�
 CT08.3 | Dosagem na Borda Válida Mínima (1) | HTTP 201 - Sucesso no cadastro | HTTP 201 - Sucesso no cadastro | Aprovado
 
 Evidências de Execução (Responses obtidos do Backend)
+
 Evidência CT08.1 — Dosagem -1 (Bloqueio)
+
 Status Retornado: 400 Bad Request
+
 Response Body (JSON):
-n
