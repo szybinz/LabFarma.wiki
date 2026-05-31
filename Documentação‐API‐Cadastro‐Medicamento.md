@@ -1,4 +1,4 @@
-Documentação da API — Cadastro de Medicamento
+Documentação da API — Cadastro de medicamento
 
 Endpoint: ```POST /api/medicamentos```
 
@@ -21,8 +21,8 @@ Corpo da Requisição (Body - JSON)
   "horario": "string (obrigatório)"
 }
 ```
-Respostas Cadastradas (Responses)
-201 — Created (Sucesso no Vínculo)
+Respostas cadastradas (Responses)
+201 — Created (Sucesso no vínculo)
 Retornado quando todos os dados atendem aos critérios de aceitação do sistema (RF2)
 ```json
 {
