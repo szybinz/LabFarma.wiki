@@ -1,4 +1,4 @@
-# Implementação de Testes de API no Postman — Cadastro de Medicamento
+# Implementação de testes de API no Postman — Cadastro de medicamento
 
 Endpoint: ```POST /api/medicamentos```
 
@@ -86,7 +86,7 @@ pm.test("Validar mensagem de erro para limite de dosagem", function () {
     pm.expect(json.mensagem).to.eql("A dosagem deve ser maior que zero.");
 });
 ```
-### Caso de Teste 04 — Erro: Dosagem Negativa (Mitigação F21)
+### Caso de Teste 04 — Erro: Dosagem negativa (Mitigação F21)
 Request Body (JSON):
 
 ```JSON{
@@ -108,7 +108,7 @@ pm.test("Validar bloqueio de dosagem negativa no escopo", function () {
     pm.expect(json.codigoErro).to.eql("DOSAGEM_INVALIDA");
 });
 ```
-### Caso de Teste 05 — Erro: Vínculo com Idoso Inexistente (ID: 80 - Mitigando F9)
+### Caso de Teste 05 — Erro: Vínculo com idoso inexistente (ID: 80 - Mitigando F9)
 
 Request Body (JSON):
 
