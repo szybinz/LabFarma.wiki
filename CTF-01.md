@@ -7,32 +7,36 @@
 | **Técnica Utilizada** | Partição de Equivalência |
 | **Tipo de Teste** | Controle de Falha |
 
-Pré-condições
-Idoso cadastrado previamente no sistema (ex: ID 1).
+## Pré-condições:
 
-Medicamento cadastrado previamente no sistema (ex: ID 12).
+* Idoso cadastrado previamente no sistema (ex: ID 1).
 
-Usuário autenticado e com permissão de escrita no endpoint /api/medicamentos/horarios.
+* Medicamento cadastrado previamente no sistema (ex: ID 12).
 
-Passos de Execução
-Configurar uma requisição HTTP POST para o endpoint de associação de grade horária.
+* Usuário autenticado e com permissão de escrita no endpoint /api/medicamentos/horarios.
 
-Inserir os IDs válidos de amarração para o idoso e o medicamento.
+## Passos de Execução
 
-No campo "horario", injetar os valores definidos nas classes de dados de entrada.
+* Configurar uma requisição HTTP POST para o endpoint de associação de grade horária.
 
-Disparar a requisição e avaliar o comportamento da camada de validação (Regex/Middleware) do backend.
+* Inserir os IDs válidos de amarração para o idoso e o medicamento.
 
-Dados de Entrada
-Classe Válida (Representante): "14:30" (String no formato HH:MM válido de 24h)
+* No campo "horario", injetar os valores definidos nas classes de dados de entrada.
 
-Classe Inválida 1 (Formato de texto puro): "tarde"
+* Disparar a requisição e avaliar o comportamento da camada de validação (Regex/Middleware) do backend.
 
-Classe Inválida 2 (Horas estouradas): "25:00"
+## Dados de Entrada
 
-Classe Inválida 3 (Minutos estourados): "08:61"
+* Classe Válida (Representante): "14:30" (String no formato HH:MM válido de 24h)
 
-Resultado Esperado
-Para a Classe Válida: O horário deve ser aceito, vinculado com sucesso ao medicamento e retornar HTTP Status 201 Created (ou 200 OK).
+* Classe Inválida 1 (Formato de texto puro): "tarde"
 
-Para as Classes Inválidas: A requisição deve ser sumariamente bloqueada na camada de controle/middleware de validação lógica por falha de correspondência de padrão (Regex). O backend deve retornar HTTP Status 400 Bad Request e não deve abrir transação ou tocar nas tabelas do banco de dados.
+* Classe Inválida 2 (Horas estouradas): "25:00"
+
+* Classe Inválida 3 (Minutos estourados): "08:61"
+
+## Resultado Esperado
+
+* Para a Classe Válida: O horário deve ser aceito, vinculado com sucesso ao medicamento e retornar HTTP Status 201 Created (ou 200 OK).
+
+* Para as Classes Inválidas: A requisição deve ser sumariamente bloqueada na camada de controle/middleware de validação lógica por falha de correspondência de padrão (Regex). O backend deve retornar HTTP Status 400 Bad Request e não deve abrir transação ou tocar nas tabelas do banco de dados.
