@@ -11,3 +11,13 @@ Headers
 Key | Value | Descrição
 -- | -- | --
 Content-Type | application/json | Obrigatório para o envio de dados em JSON
+
+Corpo da Requisição (Body - JSON)
+```json
+{
+  "idosoId": "integer (obrigatório)",
+  "nomeMedicamento": "string (obrigatório)",
+  "dosagem": "integer (obrigatório)",
+  "horario": "string (obrigatório)"
+}
+```
