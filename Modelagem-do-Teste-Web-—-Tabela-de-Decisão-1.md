@@ -43,7 +43,7 @@ Suite Setup       Dado que o usuário acessa a tela de cadastro de idosos
 Suite Teardown    E fecha o navegador
 
 *** Variables ***
-${URL}                 http://localhost:3000/idosos
+${URL}                 http://127.0.0.1:5500/idosos.html
 ${BROWSER}             chrome
 
 ${INPUT_NOME}          id=nome
