@@ -33,3 +33,71 @@ Resultado esperado: Idade inválida ou fora do escopo permitido.
 Nome: Carlos Souza | Idade: 25
 
 Resultado esperado: Sistema exclusivo para gerenciamento de idosos (Idade mínima: 50 anos).
+
+## 2. Script de Automação — idosos.robot 
+```
+*** Settings ***
+Library    SeleniumLibrary
+
+Suite Setup       Dado que o usuário acessa a tela de cadastro de idosos
+Suite Teardown    E fecha o navegador
+
+*** Variables ***
+${URL}                 http://localhost:3000/idosos
+${BROWSER}             chrome
+
+${INPUT_NOME}          id=nome
+${INPUT_IDADE}         id=idade
+${BOTAO_SALVAR}        id=btnSalvar
+${MENSAGEM}            id=mensagemErroSucesso
+
+*** Test Cases ***
+CT01 - Deve realizar cadastro de idoso com dados válidos
+    Dado que o usuário informa o nome    Roberto Silva
+    E informa a idade    72
+    Quando solicitar o salvamento
+    Então o sistema deve apresentar a mensagem    Idoso cadastrado com sucesso
+
+CT02 - Deve validar nome obrigatório
+    Dado que o usuário informa o nome    ${EMPTY}
+    E informa a idade    72
+    Quando solicitar o salvamento
+    Então o sistema deve apresentar a mensagem    O nome do idoso é obrigatório.
+
+CT03 - Deve validar idade vazia
+    Dado que o usuário informa o nome    Roberto Silva
+    E informa a idade    ${EMPTY}
+    Quando solicitar o salvamento
+    Então o sistema deve apresentar a mensagem    Idade inválida ou fora do escopo permitido.
+
+CT04 - Deve validar idade abaixo do limite permitido
+    Dado que o usuário informa o nome    Carlos Souza
+    E informa a idade    25
+    Quando solicitar o salvamento
+    Então o sistema deve apresentar a mensagem    Sistema exclusivo para gerenciamento de idosos (Idade mínima: 50 anos).
+
+*** Keywords ***
+Dado que o usuário acessa a tela de cadastro de idosos
+    Open Browser    ${URL}    ${BROWSER}
+    Maximize Browser Window
+
+Dado que o usuário informa o nome
+    [Arguments]    ${nome}
+    Input Text    ${INPUT_NOME}    ${nome}
+
+E informa a idade
+    [Arguments]    ${idade}
+    Input Text    ${INPUT_IDADE}    ${idade}
+
+Quando solicitar o salvamento
+    Click Button    ${BOTAO_SALVAR}
+
+Então o sistema deve apresentar a mensagem
+    [Arguments]    ${mensagem_esperada}
+    Element Text Should Be    ${MENSAGEM}    ${mensagem_esperada}
+
+E fecha o navegador
+    Close Browser
+```
+
+## 3.Relatório de Execução de Testes — UI Idosos
