@@ -3,7 +3,7 @@
 | ID do Caso de Teste | CTF-14 |
 | :--- | :--- |
 | **Nome do Teste** | Validação Combinatória de Concorrência de Salvamento Simultâneo |
-| **Referência FMEA / RF** | Requisito R23 (Integridade Transacional) / Falha F23 (Sobrescrita Cega por Requisições Concorrentes) |
+| **Referência FMEA / RF** | Requisito R2 (Cadastro de Medicamentos) / Falha F18 (Falha transacional / Erro de gravação no banco)|
 | **Técnica Utilizada** | Tabela de Decisão |
 | **Tipo de Teste** | Teste de Controle / Infraestrutura |
 
