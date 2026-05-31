@@ -1,11 +1,19 @@
-Endpoint: POST /api/medicamentos  
+Endpoint: POST /api/medicamentos
+
 Base URL: http://localhost:8080
+
 Ambiente de Testes: Localhost / Postman v10
+
 Esta página documenta a configuração global da requisição e os scripts JavaScript utilizados na aba Tests do Postman para automatizar a validação das respostas do endpoint de cadastro de medicamentos. 
+
 Configuração Padrão da Requisição
+
 Método: POST  
+
 URL: localhost:8080/api/medicamentos
+
 Headers:Content-Type: application/json
+
 Casos de Teste Automatizados (Scripts Postman)
 Caso de Teste 01 — Associação Realizada com Sucesso (Classe Válida)
 Request Body (JSON):
