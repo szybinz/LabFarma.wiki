@@ -1,4 +1,4 @@
-# Implementação de Testes de API no Postman — Valor de Borda (Idade Mínima: 50 anos)
+# Implementação de testes de API no Postman — Valor de borda (Idade mínima: 50 anos)
 
 **Endpoint:** `POST /api/idosos`  
 **Base URL:** `http://localhost:8080`  
@@ -53,7 +53,7 @@ pm.test("Validar mensagem de sucesso no limite inferior", function () {
     pm.expect(json.mensagem).to.eql("Idoso cadastrado com sucesso");
 });
 ```
-Caso de Teste 06.3 — Borda Válida Superior (Idade: 51 anos)
+Caso de Teste 06.3 — Borda válida superior (Idade: 51 anos)
 Request Body (JSON):
 
 ```JSON
@@ -62,7 +62,7 @@ Request Body (JSON):
   "idade": 51
 }
 ```
-Scripts de Validação:
+Scripts de validação:
 
 ```JavaScript
 pm.test("Status code deve ser 201 Created para idade acima do limite", function () {
