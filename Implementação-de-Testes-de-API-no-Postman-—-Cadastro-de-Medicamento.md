@@ -68,6 +68,8 @@ Request Body (JSON):
   "dosagem": 0,
   "horario": "07:00"
 }
+```
+
 Scripts (Postman - Tests):
 ```JavaScript
 
