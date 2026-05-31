@@ -21,7 +21,7 @@ Este relatório consolida os resultados obtidos a partir da execução automatiz
 ## Evidências de Execução (Responses obtidos do Backend)
 
 ### Evidência CT03.1 — Associação Válida (Sucesso)
-* **Status Retornado:** 201 sucesso
+**Status Retornado:** 201 sucesso
 **Response Body (JSON):**
 
 ### Evidência CT03.2 —  Horário de Administração Ausente (Bloqueio)
