@@ -1,6 +1,8 @@
-Endpoint: POST /api/medicamentos
+# Implementação de Testes de API no Postman — Cadastro de Medicamento
 
-Base URL: http://localhost:8080
+Endpoint: ```POST /api/medicamentos```
+
+Base URL: ```http://localhost:8080```
 
 Ambiente de Testes: Localhost / Postman v10
 
@@ -15,7 +17,8 @@ URL: ```localhost:8080/api/medicamentos```
 Headers:Content-Type: ```application/json```
 
 Casos de Teste Automatizados (Scripts Postman)
-Caso de Teste 01 — Associação Realizada com Sucesso (Classe Válida)
+
+### Caso de Teste 01 — Associação Realizada com Sucesso (Classe Válida)
 Request Body (JSON):
 ```JSON
 {
@@ -39,7 +42,7 @@ pm.test("Validar estrutura de sucesso do LabFarma", function () {
 });
 ```
 
-Caso de Teste 02 — Erro: Campos Obrigatórios / Horário Ausente (Mitigação F6)
+### Caso de Teste 02 — Erro: Campos Obrigatórios / Horário Ausente (Mitigação F6)
 Request Body (JSON):
 ```JSON{
   "idosoId": 1,
@@ -59,7 +62,7 @@ pm.test("Validar mensagem de erro para campos obrigatorios", function () {
     pm.expect(json.mensagem).to.eql("Todos os campos (idosoId, nomeMedicamento, horario) são obrigatórios.");
 });
 ```
-Caso de Teste 03 — Erro: Dosagem igual a Zero (Mitigação F21)
+### Caso de Teste 03 — Erro: Dosagem igual a Zero (Mitigação F21)
 Request Body (JSON):
 ```JSON
 {
@@ -83,7 +86,7 @@ pm.test("Validar mensagem de erro para limite de dosagem", function () {
     pm.expect(json.mensagem).to.eql("A dosagem deve ser maior que zero.");
 });
 ```
-Caso de Teste 04 — Erro: Dosagem Negativa (Mitigação F21)
+### Caso de Teste 04 — Erro: Dosagem Negativa (Mitigação F21)
 Request Body (JSON):
 
 ```JSON{
@@ -105,7 +108,7 @@ pm.test("Validar bloqueio de dosagem negativa no escopo", function () {
     pm.expect(json.codigoErro).to.eql("DOSAGEM_INVALIDA");
 });
 ```
-Caso de Teste 05 — Erro: Vínculo com Idoso Inexistente (ID: 80 - Mitigando F9)
+### Caso de Teste 05 — Erro: Vínculo com Idoso Inexistente (ID: 80 - Mitigando F9)
 
 Request Body (JSON):
 
