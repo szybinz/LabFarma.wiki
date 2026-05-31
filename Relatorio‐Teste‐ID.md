@@ -14,7 +14,7 @@ Este relatório consolida os resultados obtidos a partir da execução automatiz
 | **CT03.1** | Associação Válida (Sucesso) | HTTP 201 - Medicamento associado com sucesso | Medicamento associado com sucesso| Aprovado |
 | **CT03.2** | Partição Inválida (horario omitido) | HTTP 400 - bad request |  HTTP 400 - bad request | Aprovado |
 | **CT03.3** | Partição Inválida ( id ausente ) | HTTP 400 - bad request  | HTTP 400 - bad request  | Aprovado |
-| **CT03.4** | Partição Inválida ( id inexistente ) | HTTP 400 - bad request  | HTTP 400 - bad request  | Aprovado |
+| **CT03.4** | Partição Inválida ( id inexistente ) | HTTP 400 - bad request  | HTTP 201 - Medicamento associado com sucesso   | Reprovado |
 
 ---
 
