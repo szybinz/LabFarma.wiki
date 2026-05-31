@@ -22,17 +22,17 @@ Este relatório consolida os resultados obtidos a partir da execução automatiz
 
 ### Evidência CT03.1 — Associação Válida (Sucesso)
 * **Status Retornado:** 201 sucesso
-* **Response Body (JSON):**
+**Response Body (JSON):**
 
 ### Evidência CT03.2 —  Horário de Administração Ausente (Bloqueio)
 Status Retornado: 400 bad request
 
-* **Response Body (JSON):**
+**Response Body (JSON):**
 
 ### Evidência CT03.3 — ID do Idoso Ausente (Bloqueio)
-* **Status Retornado:** 400 bad request
-* **Response Body (JSON):**
+**Status Retornado:** 400 bad request
+**Response Body (JSON):**
 
 ### Evidência CT03.4 — CT04.3 — ID do Idoso inexistente (Bloqueio)
-* **Status Retornado:** 400 bad request
-* **Response Body (JSON):**
+**Status Retornado:** 400 bad request
+**Response Body (JSON):**
