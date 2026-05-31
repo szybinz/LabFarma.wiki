@@ -32,7 +32,7 @@ Status Retornado: 201 Created
 * **Response Body (JSON):**
 <img width="963" height="757" alt="Screenshot 2026-05-31 185633" src="https://github.com/user-attachments/assets/6dbf9898-1420-4892-9b7f-5a055b0d0a12" />
 
-### Evidência CT06.2 — Idade 10 Anos (Sucesso esperado)
+### Evidência CT06.3 — Idade 10 Anos (Sucesso esperado)
 Status Retornado: 201 Created
 
 * **Response Body (JSON):**
