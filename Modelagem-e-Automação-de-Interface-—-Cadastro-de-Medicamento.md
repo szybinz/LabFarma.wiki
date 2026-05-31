@@ -129,5 +129,13 @@ CT03 | A dosagem deve ser maior que zero. | A dosagem deve ser maior que zero. |
 [output.xml](https://github.com/user-attachments/files/28446459/output.xml)
 [report.html](https://github.com/user-attachments/files/28446460/report.html)
 
-Resumo
+### Comando de execução utilizado
+
+python -m robot medicamentos.robot
+
+### Resumo
 Total de testes: 3 | Aprovados: 3 | Reprovados: 0
+
+### Conclusão
+
+Os testes automatizados executados utilizando Robot Framework e SeleniumLibrary apresentaram conformidade com o comportamento esperado da tela de cadastro, sem divergências entre os resultados esperados e os resultados obtidos.
