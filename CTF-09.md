@@ -3,7 +3,7 @@
 | ID do Caso de Teste | CTF-09 |
 | :--- | :--- |
 | **Nome do Teste** | Disparo de Alerta Exato no Limite de 1 Comprimido Restante |
-| **Referência FMEA / RF** | Requisito R15 (Alertas de Estoque) / Falha F08 (Ausência de Alerta para Medicamentos Próximos do Fim) |
+| **Referência FMEA / RF** | Requisito R2 (Cadastro de Medicamentos) / Falha F6 (Medicamento sem controle / Descumprimento de Regra de Negócio)|
 | **Técnica Utilizada** | Análise de Valor de Borda |
 | **Tipo de Teste** | Teste de Controle / Rotina Automática |
 
