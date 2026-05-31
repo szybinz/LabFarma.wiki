@@ -3,7 +3,7 @@
 | ID do Caso de Teste      | CTF-05                                                        |
 | ------------------------ | ------------------------------------------------------------- |
 | **Nome do Teste**        | Bloqueio de Cadastro Duplicado de Idoso                       |
-| **Referência FMEA / RF** | Requisito R1 / Falha F8 (Cadastro duplicado não impedido)     |
+| **Referência FMEA / RF** | Requisito R1 / Falha F3 (Dados inválidos/duplicados são aceitos)|
 | **Técnica Utilizada**    | Partição de Equivalência                                      |
 | **Tipo de Teste**        | Controle de Falha                                             |
 
