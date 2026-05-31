@@ -1,9 +1,9 @@
-# Relatório de Execução de Testes — API Valor de Borda (Idade Mínima)
+# Relatório de execução de testes — API Valor de borda (Idade mínima)
 
-**Endpoint Testado:** `POST /api/idosos`  
-**Ferramenta de Execução:** Postman v10  
+**Endpoint testado:** `POST /api/idosos`  
+**Ferramenta de execução:** Postman v10  
 **Ambiente:** Local (localhost:8080)  
-**Data da Execução:** 28/05/2026  
+**Data da execução:** 28/05/2026  
 
 Este relatório consolida os resultados obtidos a partir da execução automatizada da suíte de testes de fronteira no campo `idade` para validar o Requisito Funcional RF1 (Cadastro de Idoso).
 
@@ -11,7 +11,7 @@ Este relatório consolida os resultados obtidos a partir da execução automatiz
 
 ## Tabela Resumo dos Resultados
 
-| ID | Caso de Teste / Cenário | Resultado Esperado | Resultado Obtido | Status |
+| ID | Caso de teste / Cenário | Resultado esperado | Resultado obtido | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | **CT06.1** | Idade na Borda Inválida (49 anos) | HTTP 400 - Erro de Idade Fora do Escopo | HTTP 400 - Erro de Idade Fora do Escopo | Aprovado |
 | **CT06.2** | Idade na Borda Válida Exata (50 anos) | HTTP 201 - Sucesso no cadastro | HTTP 201 - Sucesso no cadastro | Aprovado |
@@ -19,7 +19,7 @@ Este relatório consolida os resultados obtidos a partir da execução automatiz
 
 ---
 
-## Evidências de Execução (Responses obtidos do Backend)
+## Evidências de execução (Responses obtidos do Backend)
 
 ### Evidência CT06.1 — Idade 49 Anos (Bloqueio)
 * **Status Retornado:** `400 Bad Request`
@@ -39,7 +39,7 @@ Status Retornado: 201 Created
 <img width="953" height="728" alt="Screenshot 2026-05-31 185652" src="https://github.com/user-attachments/assets/ac9dd973-22fa-478c-a569-be0737739907" />
 
 
-### Resumo Estatístico
+### Resumo estatístico
 Total de Testes | Aprovados | Reprovados | Taxa de Sucesso
 -- | -- | -- | --
 3 | 3 | 0 | 100%
