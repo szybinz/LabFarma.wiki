@@ -1,3 +1,5 @@
+Modelagem do Teste Web — Cadastro de Idoso
+
 Tela: ```Cadastro de Idoso```
 
 URL de Teste: ```http://127.0.0.1:5500/idosos.html```
@@ -118,11 +120,18 @@ CT02 | O nome do idoso é obrigatório. | O nome do idoso é obrigatório. | Apr
 CT03 | Idade inválida ou fora do escopo permitido. | Idade inválida ou fora do escopo permitido. | Aprovado 
 CT04 | Sistema exclusivo para idosos (Idade mínima: 50 anos). | Sistema exclusivo para idosos (Idade mínima: 50 anos). | Aprovado 
 
-Arquivos de Evidência da Execução
+### Arquivos de Evidência da Execução
 
 [log.html](https://github.com/user-attachments/files/28446426/log.html)
 [output.xml](https://github.com/user-attachments/files/28446427/output.xml)
 [report.html](https://github.com/user-attachments/files/28446428/report.html)
 
-Resumo
+
+### Comando de execução utilizado
+python -m robot idosos.robot
+
+### Resumo
 Total de testes: 4 | Aprovados: 4 | Reprovados: 0
+
+### Conclusão
+Os testes automatizados executados utilizando Robot Framework e SeleniumLibrary apresentaram conformidade com o comportamento esperado da tela de cadastro, sem divergências entre os resultados esperados e os resultados obtidos.
