@@ -24,32 +24,21 @@ Este relatório consolida os resultados obtidos a partir da execução automatiz
 ### Evidência CT06.1 — Idade 49 Anos (Bloqueio)
 * **Status Retornado:** `400 Bad Request`
 * **Response Body (JSON):**
-```json
-{
-  "status": "erro",
-  "mensagem": "Sistema exclusivo para gerenciamento de idosos (Idade mínima: 50 anos).",
-  "codigoErro": "IDADE_FORA_DO_ESCOPO",
-  "timestamp": "2026-05-28T21:30:00.000Z"
-}
-```
+<img width="958" height="737" alt="Screenshot 2026-05-31 185621" src="https://github.com/user-attachments/assets/c5e74953-71cd-4dcc-8a1e-0eeb8414e514" />
+
 Evidência CT06.2 — Idade 50 Anos (Sucesso Exato)
 Status Retornado: 201 Created
 
 Response Body (JSON):
-```json
-{
-  "status": "sucesso",
-  "mensagem": "Idoso cadastrado com sucesso",
-  "dados": {
-    "idIdoso": 2,
-    "nome": "Cláudio Ferreira",
-    "idade": 50,
-    "observacoesMedicas": "",
-    "dataCadastro": "2026-05-28T21:31:00.000Z"
-  }
-}
-```
-Resumo Estatístico
+<img width="963" height="757" alt="Screenshot 2026-05-31 185633" src="https://github.com/user-attachments/assets/6dbf9898-1420-4892-9b7f-5a055b0d0a12" />
+
+Evidência CT06.2 — Idade 10 Anos (Sucesso esperado)
+Status Retornado: 201 Created
+* **Response Body (JSON):**
+<img width="953" height="728" alt="Screenshot 2026-05-31 185652" src="https://github.com/user-attachments/assets/ac9dd973-22fa-478c-a569-be0737739907" />
+
+
+### Resumo Estatístico
 Total de Testes | Aprovados | Reprovados | Taxa de Sucesso
 -- | -- | -- | --
 3 | 3 | 0 | 100%
