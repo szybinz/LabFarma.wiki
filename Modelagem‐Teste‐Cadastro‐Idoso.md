@@ -107,7 +107,7 @@ E fecha o navegador
 Ambiente de Testes
 Ferramenta: Robot Framework + SeleniumLibrary
 
-Navegador: Google Chrome
+Navegador: Edge
 
 URL: http://127.0.0.1:5500/idosos.html
 
