@@ -2,8 +2,8 @@
 
 | ID do Caso de Teste | CTF-07 |
 | :--- | :--- |
-| **Nome do Teste** | Proteção contra Estouro de Inteiro em ID Sequencial (IDOR) |
-| **Referência FMEA / RF** | Requisito R4 / Falha F11 (Exposição de IDs sequenciais) |
+| **Nome do Teste** | Proteção contra Injeção de IDs Inválidos e IDOR no Histórico|
+| **Referência FMEA / RF** | Requisito R4 / Falha F24 |
 | **Técnica Utilizada** | Análise de Valor de Borda |
 | **Tipo de Teste** | Controle de Falha |
 
