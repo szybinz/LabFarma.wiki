@@ -6,7 +6,7 @@ Ferramenta de Execução: Postman v10
 Ambiente: Local (localhost:8080)
 Data da Execução: 31/05/2026
 
-Este relatório consolida os resultados obtidos a partir da execução automatizada da suíte de testes de fronteira no campo dosagem para validar o Requisito Funcional RF2 (Cadastro de Medicamentos)
+Este relatório consolida os resultados obtidos a partir da execução automatizada da suíte de testes de fronteira no campo dosagem para validar o Requisito Funcional RF2 (Cadastro de medicamentos)
 
 ID | Caso de Teste / Cenário | Resultado Esperado | Resultado Obtido | Status
 -- | -- | -- | -- | --
@@ -30,7 +30,7 @@ Status Retornado: 400 Bad Request
 Response Body (JSON):
 <img width="958" height="762" alt="Screenshot 2026-05-31 191750" src="https://github.com/user-attachments/assets/eda4d297-6af5-4d2b-a46a-802d3b06271e" />
 
-Evidência CT08.3 — Dosagem 1 (Sucesso Mínimo)
+Evidência CT08.3 — Dosagem 1 (Sucesso mínimo)
 
 Status Retornado: 201 Created
 
