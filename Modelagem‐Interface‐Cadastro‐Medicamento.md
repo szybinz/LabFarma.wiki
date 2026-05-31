@@ -125,9 +125,13 @@ CT02 | Todos os campos (idosoId, nomeMedicamento, horario) são obrigatórios. |
 CT03 | A dosagem deve ser maior que zero. | A dosagem deve ser maior que zero. | Aprovado
 
 ### Arquivos de Evidência da Execução
-[log.html](https://github.com/user-attachments/files/28446458/log.html)
-[output.xml](https://github.com/user-attachments/files/28446459/output.xml)
-[report.html](https://github.com/user-attachments/files/28446460/report.html)
+### Arquivos de Evidência da Execução
+
+Arquivo | Descrição | Link
+-- | -- | -- 
+log.html | Log detalhado da execução dos testes | [log.html](https://github.com/user-attachments/files/28446458/log.html)
+output.xml | Resultado bruto da execução dos testes | [output.xml](https://github.com/user-attachments/files/28446459/output.xml)
+report.html | Resumo executivo da execução dos testes | [report.html](https://github.com/user-attachments/files/28446460/report.html)
 
 ### Comando de execução utilizado
 
