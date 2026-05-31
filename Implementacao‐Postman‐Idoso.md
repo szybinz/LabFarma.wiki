@@ -1,4 +1,4 @@
-# Implementação de Testes de API no Postman — Cadastro de Idoso
+# Implementação de testes de API no Postman — Cadastro de idoso
 
 **Endpoint:** `POST /api/idosos`  
 **Base URL:** `http://localhost:8080`  
@@ -8,7 +8,7 @@ Esta página documenta a configuração global da requisição e os scripts Java
 
 ---
 
-## Configuração Padrão da Requisição
+## Configuração padrão da requisição
 
 * **Método:** `POST`
 * **URL:** `{{base_url}}/api/idosos`
@@ -17,9 +17,9 @@ Esta página documenta a configuração global da requisição e os scripts Java
 
 ---
 
-## Casos de Teste Automatizados (Scripts Postman)
+## Casos de teste automatizados (Scripts Postman)
 
-### Caso de Teste 01 — Cadastro Realizado com Sucesso (Classe Válida)
+### Caso de Teste 01 — Cadastro realizado com sucesso (Classe Válida)
 * **Request Body (JSON):**
 ```json
 {
@@ -41,7 +41,7 @@ pm.test("Validar estrutura de sucesso do LabFarma", function () {
     pm.expect(json.dados).to.have.property('idIdoso');
 });
 ```
-Caso de Teste 02 — Erro: Nome Obrigatório (Mitigação F2)
+Caso de Teste 02 — Erro: Nome obrigatório (Mitigação F2)
 Request Body (JSON):
 ```json
 {
@@ -61,7 +61,7 @@ pm.test("Validar mensagem de erro para nome obrigatório", function () {
     pm.expect(json.mensagem).to.eql("O nome do idoso é obrigatório.");
 });
 ```
-Caso de Teste 03 — Erro: Idade Inválida/Texto (Mitigação F3)
+Caso de Teste 03 — Erro: Idade inválida/Texto (Mitigação F3)
 Request Body (JSON):
 ```json
 {
