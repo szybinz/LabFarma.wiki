@@ -25,19 +25,8 @@ Este relatório consolida os resultados obtidos a partir da execução automatiz
 ### Evidência CT01.1 — Cadastro Realizado com Sucesso
 * **Status Retornado:** `201 Created`
 * **Response Body (JSON):**
-```json
-{
-  "status": "sucesso",
-  "mensagem": "Idoso cadastrado com sucesso",
-  "dados": {
-    "idIdoso": 1,
-    "nome": "Roberto Silva",
-    "idade": 72,
-    "observacoesMedicas": "Nenhuma observação.",
-    "dataCadastro": "2026-05-28T21:00:00.000Z"
-  }
-}
-```
+<img width="928" height="703" alt="Screenshot 2026-05-31 185352" src="https://github.com/user-attachments/assets/26f0a60b-59d8-4355-877e-ca0e6a3c57ff" />
+
 Evidência CT01.2 — Validação de Nome Obrigatório
 Status Retornado: 400 Bad Request
 
