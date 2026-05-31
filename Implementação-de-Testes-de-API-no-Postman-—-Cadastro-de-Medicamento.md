@@ -105,3 +105,29 @@ pm.test("Validar bloqueio de dosagem negativa no escopo", function () {
     pm.expect(json.codigoErro).to.eql("DOSAGEM_INVALIDA");
 });
 ```
+Caso de Teste 05 — Erro: Vínculo com Idoso Inexistente (ID: 80 - Mitigando F9)
+
+Request Body (JSON):
+
+```JSON
+{
+  "idosoId": 80,
+  "nomeMedicamento": "G飛ntamicina 40mg",
+  "dosagem": 40,
+  "horario": "14:00"
+}
+```
+Scripts (Postman - Tests):
+
+```JavaScript
+pm.test("Status code deve ser 400 Bad Request para ID inexistente", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Validar mensagem de erro de integridade relacional", function () {
+    var json = pm.response.json();
+    pm.expect(json.status).to.eql("erro");
+    pm.expect(json.codigoErro).to.eql("IDOSO_INEXISTENTE");
+    pm.expect(json.mensagem).to.eql("Nenhum idoso encontrado com o ID 80. Vínculo impossível.");
+});
+```
