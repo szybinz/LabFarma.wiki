@@ -3,7 +3,7 @@
 | ID do Caso de Teste      | CTF-10                                                              |
 | ------------------------ | ------------------------------------------------------------------- |
 | **Nome do Teste**        | Rejeição de Horários com Intervalo Inferior ao Mínimo Entre Doses   |
-| **Referência FMEA / RF** | Requisito R3 / Falha F15 (Intervalo insuficiente entre doses aceito)|
+| **Referência FMEA / RF** | Requisito R2 / Falha F5|
 | **Técnica Utilizada**    | Análise de Valor de Borda                                           |
 | **Tipo de Teste**        | Controle de Falha                                                   |
 
