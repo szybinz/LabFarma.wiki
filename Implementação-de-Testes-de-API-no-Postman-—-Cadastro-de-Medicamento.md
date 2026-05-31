@@ -8,11 +8,11 @@ Esta página documenta a configuração global da requisição e os scripts Java
 
 Configuração Padrão da Requisição
 
-Método: POST  
+Método: ```POST ``` 
 
-URL: localhost:8080/api/medicamentos
+URL: ```localhost:8080/api/medicamentos```
 
-Headers:Content-Type: application/json
+Headers:Content-Type: ```application/json```
 
 Casos de Teste Automatizados (Scripts Postman)
 Caso de Teste 01 — Associação Realizada com Sucesso (Classe Válida)
