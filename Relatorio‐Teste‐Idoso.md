@@ -9,7 +9,7 @@ Este relatório consolida os resultados obtidos a partir da execução automatiz
 
 ---
 
-## 📊 Tabela Resumo dos Resultados
+## Tabela Resumo dos Resultados
 
 | ID | Caso de Teste / Cenário | Resultado Esperado | Resultado Obtido | Status |
 | :--- | :--- | :--- | :--- | :--- |
