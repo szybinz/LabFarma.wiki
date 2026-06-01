@@ -6,7 +6,7 @@
 **Técnica Utilizada:** Partição de Equivalência  
 **Tipo de Teste:** Teste de Aceite  
 
-## 1. Matriz de condições e cenários (Análise Base)
+## 1. Matriz de condições e cenários (Análise base)
 
 | Condição / Regra | CT05.1 | CT05.2 | CT05.3 | CT05.4 |
 | :--- | :---: | :---: | :---: | :---: |
@@ -119,7 +119,7 @@ E fecha o navegador
     Close Browser
 ```
 
-## 4. Relatório de Execução de Testes — UI Idosos
+## 4. Relatório de Execução de Testes — UI Idosos CT-05
 
 ### Ambiente de testes
 
