@@ -37,7 +37,7 @@ Nome: Carlos Souza | Idade: 25
 Resultado esperado: Sistema exclusivo para gerenciamento de idosos (Idade mínima: 50 anos).
 
 ## 2. Script de Automação — idosos.robot 
-```
+```robot
 *** Settings ***
 Library    SeleniumLibrary
 
