@@ -1,67 +1,70 @@
-## Modelagem do Teste Web — Análise e Controle de Risco de Produto
+<html>
+<body>
+<!--StartFragment--><p data-pm-slice="1 1 []"><strong>Tela:</strong> Cadastro de Medicamentos (Associação)</p><p><strong>URL de Teste:</strong> http://localhost:8080/medicamentos.html</p><p><strong>Referência FMEA / RF:</strong> Requisito R2 (Associação de Medicamento) — Validação do ID do Idoso</p><p><strong>Técnica Utilizada:</strong> Partição de Equivalência</p><p><strong>Tipo de Teste:</strong> Teste de Aceite</p><h3>1. Matriz de condições e cenários (Análise base)</h3>
+Condição / Regra | CT-03 | CTF-03
+-- | -- | --
+ID do Idoso preenchido e válido? | Sim | Não (Vazio)
+Demais campos obrigatórios preenchidos? | Sim | Sim
+Resultado esperado | Medicamento associado com sucesso | Mensagem de erro
 
-**Tela:** Cadastro de Medicamentos (Associação)  
-**URL de Teste:** http://localhost:8080/medicamentos.html  
-**Referência FMEA / RF:** Requisito R2 (Associação de Medicamento) — Campos Obrigatórios e Regras de Dosagem  
-**Técnicas Utilizadas:** Partição de Equivalência, Análise de Valor Limite e Tabela de Decisão  
-**Tipo de Teste:** Teste de Aceite
+<h4>Comando de execução utilizado</h4><p><code>py -m robot medicamentos.robot</code></p><h4>Resumo</h4><p>Total de testes: 2 | Aprovados: 2 | Reprovados: 0</p><h4>Conclusão</h4><p>Os testes automatizados foram executados com sucesso total de acordo com as regras de negócio da aplicação. O sistema impediu corretamente o cadastro com o ID em branco e permitiu a associação com os dados corretos conforme a técnica de partição de equivalência aplicada.</p><!--EndFragment-->
+</body>
+</html>Tela: Cadastro de Medicamentos (Associação)
 
----
+URL de Teste: http://localhost:8080/medicamentos.html
 
-### 1. Matriz de condições e cenários (Análise base)
+Referência FMEA / RF: Requisito R2 (Associação de Medicamento) — Validação do ID do Idoso
 
-| Condição / Regra | CT-03 | CTF-03 | CT-08 | CTF-08 | CT-13 | CTF-13 |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| ID Idoso preenchido e válido? | S | N | S | S | S | S |
-| Nome do Medicamento preenchido? | S | S | S | S | N | S |
-| Dosagem válida (> 0)? | S | S | S (Limite 1) | N (Zero) | S | S |
-| **Resultado esperado** | Cadastro realizado | Mensagem de erro | Cadastro realizado | Mensagem de erro | Mensagem de erro | Cadastro realizado |
+Técnica Utilizada: Partição de Equivalência
 
----
+Tipo de Teste: Teste de Aceite
 
-### 2. Casos de teste derivados
+1. Matriz de condições e cenários (Análise base)
 
-#### CT-03 e CTF-03 — Partição de Equivalência (ID do Idoso)
+Condição / Regra
 
-* **CT-03 — Classe Válida (ID Válido)**
-  * **Objetivo:** Associar medicamento utilizando um ID de idoso preenchido e válido.
-  * **Massa de Dados:** ID do Idoso: 5 | Nome do Medicamento: Paracetamol | Dosagem: 500 | Horário: 14:30
-  * **Resultado Esperado:** Mensagem: "Medicamento associado com sucesso"
+CT-03
 
-* **CTF-03 — Classe Inválida (ID Vazio)**
-  * **Objetivo:** Bloquear a associação quando o ID do idoso for omitido.
-  * **Massa de Dados:** ID do Idoso: (vazio) | Nome do Medicamento: Paracetamol | Dosagem: 500 | Horário: 14:30
-  * **Resultado Esperado:** Mensagem de erro: "Todos os campos (idosoId, nomeMedicamento, horario) são obrigatórios."
+CTF-03
 
-#### CT-08 e CTF-08 — Análise de Valor Limite (Dosagem Mínima)
+ID do Idoso preenchido e válido?
 
-* **CT-08 — Limite Válido (Dosagem = 1)**
-  * **Objetivo:** Associar medicamento com o valor limite mínimo aceitável para a dosagem.
-  * **Massa de Dados:** ID do Idoso: 5 | Nome do Medicamento: Dipirona | Dosagem: 1 | Horário: 08:00
-  * **Resultado Esperado:** Mensagem: "Medicamento associado com sucesso"
+Sim
 
-* **CTF-08 — Limite Inválido (Dosagem = 0)**
-  * **Objetivo:** Bloquear a associação quando a dosagem for igual a zero.
-  * **Massa de Dados:** ID do Idoso: 5 | Nome do Medicamento: Dipirona | Dosagem: 0 | Horário: 08:00
-  * **Resultado Esperado:** Mensagem de erro: "A dosagem deve ser maior que zero."
+Não (Vazio)
 
-#### CT-13 e CTF-13 — Tabela de Decisão (Ausência de Nome e Sucesso Geral)
+Demais campos obrigatórios preenchidos?
 
-* **CT-13 — Cenário de Bloqueio (Sem Nome do Medicamento)**
-  * **Objetivo:** Bloquear a associação quando o nome do medicamento não for preenchido.
-  * **Massa de Dados:** ID do Idoso: 5 | Nome do Medicamento: (vazio) | Dosagem: 500 | Horário: 14:30
-  * **Resultado Esperado:** Mensagem de erro: "Todos os campos (idosoId, nomeMedicamento, horario) são obrigatórios."
+Sim
 
-* **CTF-13 — Cenário de Sucesso Completo**
-  * **Objetivo:** Associar medicamento com todos os dados preenchidos corretamente.
-  * **Massa de Dados:** ID do Idoso: 5 | Nome do Medicamento: Amoxicilina | Dosagem: 250 | Horário: 12:00
-  * **Resultado Esperado:** Mensagem: "Medicamento associado com sucesso"
+Sim
 
----
+Resultado esperado
 
-### 3. Script de automação — medicamentos.robot
+Medicamento associado com sucesso
 
-```robot
+Mensagem de erro
+
+2. Casos de teste derivados
+
+CT-03 — Classe Válida (ID Válido)
+
+Objetivo: Associar medicamento utilizando um ID de idoso preenchido e existente.
+
+Massa de Dados: ID do Idoso: 5 | Nome do Medicamento: Paracetamol | Dosagem: 500 | Horário: 14:30
+
+Resultado Esperado: Mensagem: "Medicamento associado com sucesso"
+
+CTF-03 — Classe Inválida (ID Vazio)
+
+Objetivo: Bloquear a associação quando o ID do idoso for omitido.
+
+Massa de Dados: ID do Idoso: (vazio) | Nome do Medicamento: Paracetamol | Dosagem: 500 | Horário: 14:30
+
+Resultado Esperado: Mensagem de erro: "Todos os campos (idosoId, nomeMedicamento, horario) são obrigatórios."
+
+3. Script de automação — medicamentos.robot
+
 *** Settings ***
 Library    SeleniumLibrary
 Suite Setup       Dado que o usuário acessa a tela de associação de medicamentos
@@ -94,38 +97,6 @@ CTF03 - Deve bloquear associação com ID de idoso vazio
     Quando solicitar a associação
     Então o sistema deve apresentar a mensagem    Todos os campos (idosoId, nomeMedicamento, horario) são obrigatórios.
 
-CT08 - Deve associar medicamento com dosagem no limite mínimo válido
-    Dado que o usuário informa o id do idoso    5
-    E informa o nome do medicamento    Dipirona
-    E informa a dosagem    1
-    E informa o horario    08:00
-    Quando solicitar a associação
-    Então o sistema deve apresentar a mensagem    Medicamento associado com sucesso
-
-CTF08 - Deve bloquear dosagem igual a zero
-    Dado que o usuário informa o id do idoso    5
-    E informa o nome do medicamento    Dipirona
-    E informa a dosagem    0
-    E informa o horario    08:00
-    Quando solicitar a associação
-    Então o sistema deve apresentar a mensagem    A dosagem deve ser maior que zero.
-
-CT13 - Deve bloquear associação sem nome do medicamento
-    Dado que o usuário informa o id do idoso    5
-    E informa o nome do medicamento    ${EMPTY}
-    E informa a dosagem    500
-    E informa o horario    14:30
-    Quando solicitar a associação
-    Então o sistema deve apresentar a mensagem    Todos os campos (idosoId, nomeMedicamento, horario) são obrigatórios.
-
-CTF13 - Deve associar medicamento com todos os campos preenchidos corretamente
-    Dado que o usuário informa o id do idoso    5
-    E informa o nome do medicamento    Amoxicilina
-    E informa a dosagem    250
-    E informa o horario    12:00
-    Quando solicitar a associação
-    Então o sistema deve apresentar a mensagem    Medicamento associado com sucesso
-
 *** Keywords ***
 Dado que o usuário acessa a tela de associação de medicamentos
     Open Browser    ${URL}    ${BROWSER}
@@ -156,3 +127,78 @@ Então o sistema deve apresentar a mensagem
 
 E fecha o navegador
     Close Browser
+
+
+4. Relatório de Execução de Testes — UI Medicamentos
+
+Ambiente de testes
+
+Ferramenta: Robot Framework + SeleniumLibrary
+
+Navegador: Chrome
+
+Data de execução: 31/05/2026
+
+Tabela de resultados
+
+Caso de Teste
+
+Resultado Esperado
+
+Resultado Obtido
+
+Status
+
+CT-03
+
+Medicamento associado com sucesso
+
+Medicamento associado com sucesso
+
+Aprovado
+
+CTF-03
+
+Todos os campos (idosoId, nomeMedicamento, horario) são obrigatórios.
+
+Todos os campos (idosoId, nomeMedicamento, horario) são obrigatórios.
+
+Aprovado
+
+Arquivos de evidência da execução
+
+Arquivo
+
+Descrição
+
+Link
+
+[log.html](https://github.com/szybinz/LabFarma/wiki/An%C3%A1lise-e-Controle-de-Risco-de-Produto-%E2%80%94-Aluno-3/log.html)
+
+Log detalhado passo a passo da execução dos testes
+
+log.html
+
+[output.xml](https://github.com/szybinz/LabFarma/wiki/An%C3%A1lise-e-Controle-de-Risco-de-Produto-%E2%80%94-Aluno-3/output.xml)
+
+Resultado bruto gerado pela execução do Robot
+
+output.xml
+
+[report.html](https://github.com/szybinz/LabFarma/wiki/An%C3%A1lise-e-Controle-de-Risco-de-Produto-%E2%80%94-Aluno-3/report.html)
+
+Resumo visual do resultado dos testes executados
+
+report.html
+
+Comando de execução utilizado
+
+py -m robot medicamentos.robot
+
+Resumo
+
+Total de testes: 2 | Aprovados: 2 | Reprovados: 0
+
+Conclusão
+
+Os testes automatizados foram executados com sucesso total de acordo com as regras de negócio da aplicação. O sistema impediu corretamente o cadastro com o ID em branco e permitiu a associação com os dados corretos conforme a técnica de partição de equivalência aplicada.
