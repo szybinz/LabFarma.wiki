@@ -116,7 +116,8 @@ Então o sistema deve apresentar a mensagem de erro
     Should Contain    ${style_atual}    color: red;
 
 E fecha o navegador
-    Close Browser```
+    Close Browser
+```
 
 ## 4. Relatório de Execução de Testes — UI Idosos
 
