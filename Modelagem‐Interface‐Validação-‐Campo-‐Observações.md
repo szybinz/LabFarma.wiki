@@ -1,46 +1,46 @@
-# Modelagem do Teste Web — Validação do Campo de Observações Médicas
+# Modelagem do teste web — Validação do campo de observações médicas
 
-**Tela:** `Cadastro de Idoso`  
+**Tela:** `Cadastro de idoso`  
 **URL de Teste:** `http://127.0.0.1:5500/idosos.html`  
 **Referência FMEA / RF:** Requisito R1 (Cadastro de Idoso) — Campo Opcional com Limite de Caracteres  
 **Técnica Utilizada:** Partição de Equivalência  
 **Tipo de Teste:** Teste de Aceite  
 
-## 1. Matriz de Condições e Cenários (Análise Base)
+## 1. Matriz de condições e cenários (Análise Base)
 
 | Condição / Regra | CT05.1 | CT05.2 | CT05.3 | CT05.4 |
 | :--- | :---: | :---: | :---: | :---: |
-| **Campos Obrigatórios preenchidos e válidos?** | S | S | S | S |
+| **Campos obrigatórios preenchidos e válidos?** | S | S | S | S |
 | **Observação preenchida dentro do limite?** | S (Completo) | S (Curto) | N (Omitido) | N (Excede 500 caract.) |
-| **Resultado Esperado** | Cadastro realizado | Cadastro realizado | Cadastro realizado | Mensagem de erro (Limite excedido) |
+| **Resultado esperado** | Cadastro realizado | Cadastro realizado | Cadastro realizado | Mensagem de erro (Limite excedido) |
 
 ---
 
-## 2. Casos de Teste Derivados
+## 2. Casos de teste derivados
 
-### CT05.1 — Classe Válida 1 (Observação com conteúdo completo)
+### CT05.1 — Classe válida 1 (Observação com conteúdo completo)
 * **Objetivo:** Inserir um texto de observação médica dentro do limite permitido.
 * **Massa de Dados:** Nome: `Ana Paula Ferreira` \| Idade: `68` \| Observações: `"Hipertenso, faz uso contínuo de Losartana."`
 * **Resultado Esperado:** Idoso cadastrado com sucesso.
 
-### CT05.2 — Classe Válida 2 (Observação curta)
+### CT05.2 — Classe válida 2 (Observação curta)
 * **Objetivo:** Inserir um texto mínimo no campo de observações.
 * **Massa de Dados:** Nome: `Ana Paula Ferreira` \| Idade: `68` \| Observações: `"Nenhuma observação."`
 * **Resultado Esperado:** Idoso cadastrado com sucesso.
 
-### CT05.3 — Classe Válida 3 / Omitida (Campo ausente)
+### CT05.3 — Classe válida 3 / Omitida (Campo ausente)
 * **Objetivo:** Deixar o campo de observações vazio para verificar a opcionalidade na UI.
 * **Massa de Dados:** Nome: `Ana Paula Ferreira` \| Idade: `68` \| Observações: `(vazio)`
 * **Resultado Esperado:** Idoso cadastrado com sucesso.
 
-### CT05.4 — Classe Inválida 2 (Texto acima do limite)
+### CT05.4 — Classe inválida 2 (Texto acima do limite)
 * **Objetivo:** Enviar uma string com mais de 500 caracteres para verificar o bloqueio e mensagem de erro.
 * **Massa de Dados:** Nome: `Ana Paula Ferreira` \| Idade: `68` \| Observações: Texto longo contendo mais de 500 caracteres.
 * **Resultado Esperado:** Rejeição com a mensagem: `"O campo de observações excede o limite de caracteres permitido."`
 
 ---
 
-## 3. Script de Automação — `idosos.robot`
+## 3. Script de automação — `idosos.robot`
 
 ```robot
 *** Settings ***
@@ -117,3 +117,29 @@ Então o sistema deve apresentar a mensagem de erro
 
 E fecha o navegador
     Close Browser
+
+## 4. Relatório de Execução de Testes — UI Idosos
+
+### Ambiente de testes
+
+* Ferramenta: Robot Framework + SeleniumLibrary
+
+* Navegador: Chrome
+
+* URL: http://127.0.0.1:5500/idosos.html
+
+* Data de execução: 31/05/2026
+
+### Tabela de resultados
+
+Caso de Teste | Resultado Esperado | Resultado Obtido | Status
+-- | -- | -- | --
+CT05.1 | Idoso cadastrado com sucesso | Idoso cadastrado com sucesso | Aprovado
+CT05.2 | Idoso cadastrado com sucesso | Idoso cadastrado com sucesso | Aprovado
+CT05.3 | Idoso cadastrado com sucesso | Idoso cadastrado com sucesso | Aprovado
+CT05.4 | O campo de observações excede o limite de caracteres permitido. | Idoso cadastrado com sucesso | Reprovado
+
+### Arquivos de evidência da execução
+
+
+
