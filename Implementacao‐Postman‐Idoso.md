@@ -6,7 +6,7 @@
 
 Esta página documenta a configuração global da requisição e os scripts JavaScript utilizados na aba **Tests** do Postman para automatizar a validação das respostas do endpoint de cadastro de idosos.
 
-O resultado dos testes podem ser encontratos em (/relatorio-teste-idoso)
+O resultado dos testes podem ser encontratos em [Relatorio de teste do cadastro de idoso](relatorio-teste-idoso)
 
 ---
 
