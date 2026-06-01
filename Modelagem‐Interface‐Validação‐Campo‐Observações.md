@@ -44,7 +44,6 @@
 
 ```robot
 *** Settings ***
-Documentation     CT-05: Validação do Campo de Observações Médicas no Cadastro
 Library           SeleniumLibrary
 
 Suite Setup       Dado que o usuário acessa a tela de cadastro de idosos
