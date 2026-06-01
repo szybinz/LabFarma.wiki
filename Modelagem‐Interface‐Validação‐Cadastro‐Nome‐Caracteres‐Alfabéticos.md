@@ -40,7 +40,7 @@
 
 ---
 
-## 3. Script de automação — `ct_02_nome.robot`
+## 3. Script de automação — `idosos.robot`
 
 ```robot
 *** Settings ***
@@ -117,4 +117,42 @@ Então o sistema deve apresentar a mensagem de erro
 E fecha o navegador
     Close Browser
 ```
+## 4. Relatório de execução de testes — UI Idosos CT-02
+
+### Ambiente de testes
+
+* Ferramenta: Robot Framework + SeleniumLibrary
+
+* Navegador: Chrome
+
+* URL: http://127.0.0.1:5500/idosos.html
+
+* Data de execução: 31/05/2026
+
+### Tabela de resultados
+
+Caso de Teste | Resultado Esperado | Resultado Obtido | Status
+-- | -- | -- | --
+CT02.1 | Idoso cadastrado com sucesso | Idoso cadastrado com sucesso | Aprovado
+CT02.2 | O nome do idoso deve conter apenas caracteres alfabéticos. | O nome do idoso deve conter apenas caracteres alfabéticos. | Aprovado
+CT02.3 | O nome do idoso é obrigatório. | O nome do idoso é obrigatório. | Aprovado
+CT02.4 | O nome do idoso é obrigatório. | O nome do idoso é obrigatório. | Aprovado
+
+### Arquivos de evidência da execução
+
+Arquivo | Descrição | Link
+-- | -- | -- 
+log.html | Log detalhado da execução dos testes | [log.html](https://github.com/user-attachments/files/28447873/log.html)
+output.xml | Resultado bruto da execução dos testes | [output.xml](https://github.com/user-attachments/files/28447874/output.xml)
+report.html | Resumo executivo da execução dos testes | [report.html](https://github.com/user-attachments/files/28447875/report.html)
+
+
+### Comando de execução utilizado
+python -m robot idosos.robot
+
+### Resumo
+Total de testes: 4 | Aprovados: 4 | Reprovados: 0
+
+### Conclusão
+Os testes automatizados executados utilizando Robot Framework e SeleniumLibrary apresentaram conformidade com o comportamento esperado da tela de cadastro, sem divergências entre os resultados esperados e os resultados obtidos.
 
