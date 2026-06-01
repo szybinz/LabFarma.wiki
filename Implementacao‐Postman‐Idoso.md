@@ -50,7 +50,7 @@ Request Body (JSON):
 }
 ```
 Scripts (Postman - Tests):
-```json
+```javascript
 pm.test("Status code deve ser 400 Bad Request", function () {
     pm.response.to.have.status(400);
 });
