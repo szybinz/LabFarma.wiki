@@ -13,13 +13,13 @@ A proposta é oferecer uma ferramenta digital que centralize informações impor
 
 # Tecnologias Utilizadas
 
-Front-end: ...
+Front-end: HTML/js
 
-Back-end: ...
+Back-end: NODE.js
 
-API REST para comunicação entre front-end e back-end(??)
+API REST para comunicação entre front-end e back-end
 
-Banco de dados ...
+Banco de dados: não utilizado
 
 # Equipe do Projeto
 
