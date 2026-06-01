@@ -44,7 +44,6 @@
 
 ```robot
 *** Settings ***
-Documentation     CT-02: Cadastro de nome com caracteres alfabéticos
 Library           SeleniumLibrary
 
 Suite Setup       Dado que o usuário acessa a tela de cadastro de idosos
