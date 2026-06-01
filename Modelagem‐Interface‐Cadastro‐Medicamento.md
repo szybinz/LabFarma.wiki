@@ -33,7 +33,7 @@ Dados de Entrada: Idoso ID: 1 | Medicamento: Atenolol 25mg | Dosagem: 0 | Horár
 Resultado esperado: A dosagem deve ser maior que zero.
 
 2. Script de Automação — ```medicamentos.robot```
-```
+```robot
 *** Settings ***
 Library    SeleniumLibrary
 
