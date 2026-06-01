@@ -142,5 +142,20 @@ CT05.4 | O campo de observações excede o limite de caracteres permitido. | Ido
 
 ### Arquivos de evidência da execução
 
+Arquivo | Descrição | Link
+-- | -- | -- 
+log.html | Log detalhado da execução dos testes | [log.html](https://github.com/user-attachments/files/28447375/log.html)
+output.xml | Resultado bruto da execução dos testes | [output.xml](https://github.com/user-attachments/files/28447380/output.xml)
+report.html | Resumo executivo da execução dos testes | [report.html](https://github.com/user-attachments/files/28447387/report.html)
+
+
+### Comando de execução utilizado
+python -m robot idosos.robot
+
+### Resumo
+Total de testes: 4 | Aprovados: 3 | Reprovados: 1
+
+### Conclusão
+Os testes automatizados executados utilizando Robot Framework e SeleniumLibrary apresentaram conformidade em 3 dos testes porém ocorreu falha em 1 dos testes.
 
 
