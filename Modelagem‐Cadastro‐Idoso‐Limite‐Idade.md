@@ -1,4 +1,4 @@
-# Modelagem do teste web - Cadastro de Idoso com Limite de Idade (Vinicius Leal Duarte)
+# Modelagem do Teste Web - Cadastro de Idoso com Limite de Idade (Vinicius Leal Duarte)
 
 **Tela:** `Cadastro de idoso`  
 **URL de Teste:** `http://127.0.0.1:5500/idosos.html`  
