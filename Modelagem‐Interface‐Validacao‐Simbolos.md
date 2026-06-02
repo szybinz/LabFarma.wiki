@@ -30,10 +30,13 @@ Nome: `Maria Silva` | Idade: 65
 Resultado esperado: Idoso cadastrado com sucesso.
 
 ## Script de Automação — CT-Sofia-01-Simbolos.robot
+
 *** Settings ***
 Library    SeleniumLibrary
 Suite Setup       Abrir Navegador
 Suite Teardown    Fechar Navegador
+
+
 *** Variables ***
 ${URL}        http://127.0.0.1:5500/idosos.html
 ${BROWSER}    chrome
@@ -53,6 +56,8 @@ Input Text      id=nome      Maria Silva
 Input Text      id=idade     65
 Click Button    id=btnSalvar
 Wait Until Page Contains    Idoso cadastrado com sucesso
+
+
 *** Keywords ***
 Abrir Navegador
 Open Browser    ${URL}    ${BROWSER}
