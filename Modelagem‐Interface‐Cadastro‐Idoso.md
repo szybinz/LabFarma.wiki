@@ -2,7 +2,7 @@
 
 Tela: ```Cadastro de Idoso```
 
-URL de Teste: ```http://127.0.0.1:5500/idosos.html```
+URL de Teste: ```http://127.0.0.1:5500/idosos.html``` (teste realizado utilizando live server)
 
 Condição / Regra | CT01 | CT02 | CT03 | CT04
 -- | -- | -- | -- | --
@@ -45,7 +45,7 @@ Suite Setup       Dado que o usuário acessa a tela de cadastro de idosos
 Suite Teardown    E fecha o navegador
 
 *** Variables ***
-${URL}                 http://127.0.0.1:5500/idosos.html
+${URL}                 http://127.0.0.1:5500/idosos.html 
 ${BROWSER}             chrome
 
 ${INPUT_NOME}          id=nome
