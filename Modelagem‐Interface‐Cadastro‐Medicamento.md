@@ -40,7 +40,7 @@ Suite Setup       Dado que o usuário acessa a tela de cadastro de medicamentos
 Suite Teardown    E fecha o navegador
 
 *** Variables ***
-${URL}                 http://127.0.0.1:5500/medicamentos.html
+${URL}                 http://127.0.0.1:5500/medicamentos.html (teste realizado utilizando live server)
 ${BROWSER}             edge
 
 ${INPUT_IDOSOID}       id=idosoId
