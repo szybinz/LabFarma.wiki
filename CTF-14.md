@@ -1,4 +1,4 @@
-# Caso de Teste: CTF-14
+# Caso de Teste: CTF-14 - (Sabrina da Silva Moreira)
 
 | ID do Caso de Teste | CTF-14 |
 | :--- | :--- |
