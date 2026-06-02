@@ -1,5 +1,4 @@
-# Caso de Teste: CTF-11 (Aluno Pedro)
-
+# Caso de Teste: CTF-11 (Pedro Henrique Nascimento da Silva)
 | ID do Caso de Teste | CTF-11 |
 | :--- | :--- |
 | **Nome do Teste** | Tratamento de Concorrência e Double Submit |
