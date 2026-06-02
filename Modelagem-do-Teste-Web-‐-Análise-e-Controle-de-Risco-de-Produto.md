@@ -1,4 +1,4 @@
-# Modelagem do Teste Web — Análise e Controle de Risco de Produto (Aluno 3)
+# Modelagem do Teste Web - Análise e Controle de Risco de Produto
 
 **Tela:** Cadastro de Medicamentos (Associação)
 
