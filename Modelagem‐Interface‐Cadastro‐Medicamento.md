@@ -1,4 +1,4 @@
-# Modelagem e Automação de Interface — Cadastro de Medicamento (Pedro Henrique Nascimento da Silva)
+# Modelagem e Automação de Interface - Cadastro de Medicamento (Pedro Henrique Nascimento da Silva)
 
 Tela: ```Cadastro de Medicamento ```
 
@@ -16,17 +16,17 @@ Resultado Esperado | Medicamento associado | Campos obrigatórios | Dosagem inv�
 
 ## Casos de Teste Derivados
 
-### CT01 — Validação da Regra R1 (Sucesso)
+### CT01 - Validação da Regra R1 (Sucesso)
 Dados de Entrada: Idoso ID: 1 | Medicamento: Metformina 850mg | Dosagem: 850 | Horário: 12:00
 
 Resultado esperado: Medicamento associado com sucesso.
 
-### CT02 — Validação da Regra R1 (Falha)
+### CT02 - Validação da Regra R1 (Falha)
 Dados de Entrada: Idoso ID: 1 | Medicamento: Paracetamol 500mg | Dosagem: 500 | Horário: (vazio)
 
 Resultado esperado: Todos os campos (idosoId, nomeMedicamento, horario) são obrigatórios.
 
-### CT03 — Validação da Regra R2 (Falha)
+### CT03 - Validação da Regra R2 (Falha)
 Dados de Entrada: Idoso ID: 1 | Medicamento: Atenolol 25mg | Dosagem: 0 | Horário: 07:00
 
 Resultado esperado: A dosagem deve ser maior que zero.
@@ -107,7 +107,7 @@ E fecha o navegador
     Close Browser
 ```
 
-## 3. Relatório de Execução de Testes — UI Medicamentos
+## 3. Relatório de Execução de Testes - UI Medicamentos
 Ambiente de Testes
 Ferramenta: Robot Framework + SeleniumLibrary
 
