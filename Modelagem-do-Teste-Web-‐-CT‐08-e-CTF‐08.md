@@ -127,7 +127,7 @@ Data de execução: 01/06/2026
 | :--- | :--- | :--- |
 | log.html | Log detalhado da execução dos testes | [log.html](https://github.com/user-attachments/files/28486020/log.html) |
 | output.xml | Resultado bruto da execução dos testes | [output.xml](https://github.com/user-attachments/files/28486012/output.xml) |
-| report.html | Resumo executivo da execução dos testes | [report.xml](https://github.com/user-attachments/files/28486013/report.html |
+| report.html | Resumo executivo da execução dos testes | [report.xml](https://github.com/user-attachments/files/28486013/report.html) |
 
 
 ### Comando de execução utilizado
