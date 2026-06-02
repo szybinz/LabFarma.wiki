@@ -2,7 +2,7 @@
 
 **Tela:** `Cadastro de idoso`  
 **URL de Teste:** `http://127.0.0.1:5500/idosos.html`  
-**Referência FMEA / RF:** Requisito R1 (Cadastro de Idoso) — Campo Opcional com Limite de Caracteres  
+**Referência FMEA / RF:** Requisito R1 (Cadastro de Idoso) - Campo Opcional com Limite de Caracteres  
 **Técnica Utilizada:** Partição de Equivalência  
 **Tipo de Teste:** Teste de Aceite  
 
@@ -18,29 +18,29 @@
 
 ## 2. Casos de teste derivados
 
-### CT05.1 — Classe válida 1 (Observação com conteúdo completo)
+### CT05.1 - Classe válida 1 (Observação com conteúdo completo)
 * **Objetivo:** Inserir um texto de observação médica dentro do limite permitido.
 * **Massa de Dados:** Nome: `Ana Paula Ferreira` \| Idade: `68` \| Observações: `"Hipertenso, faz uso contínuo de Losartana."`
 * **Resultado Esperado:** Idoso cadastrado com sucesso.
 
-### CT05.2 — Classe válida 2 (Observação curta)
+### CT05.2 - Classe válida 2 (Observação curta)
 * **Objetivo:** Inserir um texto mínimo no campo de observações.
 * **Massa de Dados:** Nome: `Ana Paula Ferreira` \| Idade: `68` \| Observações: `"Nenhuma observação."`
 * **Resultado Esperado:** Idoso cadastrado com sucesso.
 
-### CT05.3 — Classe válida 3 / Omitida (Campo ausente)
+### CT05.3 - Classe válida 3 / Omitida (Campo ausente)
 * **Objetivo:** Deixar o campo de observações vazio para verificar a opcionalidade na UI.
 * **Massa de Dados:** Nome: `Ana Paula Ferreira` \| Idade: `68` \| Observações: `(vazio)`
 * **Resultado Esperado:** Idoso cadastrado com sucesso.
 
-### CT05.4 — Classe inválida 2 (Texto acima do limite)
+### CT05.4 - Classe inválida 2 (Texto acima do limite)
 * **Objetivo:** Enviar uma string com mais de 500 caracteres para verificar o bloqueio e mensagem de erro.
 * **Massa de Dados:** Nome: `Ana Paula Ferreira` \| Idade: `68` \| Observações: Texto longo contendo mais de 500 caracteres.
 * **Resultado Esperado:** Rejeição com a mensagem: `"O campo de observações excede o limite de caracteres permitido."`
 
 ---
 
-## 3. Script de automação — `idosos.robot`
+## 3. Script de automação - `idosos.robot`
 
 ```robot
 *** Settings ***
@@ -118,7 +118,7 @@ E fecha o navegador
     Close Browser
 ```
 
-## 4. Relatório de Execução de Testes — UI Idosos CT-05
+## 4. Relatório de Execução de Testes - UI Idosos CT-05
 
 ### Ambiente de testes
 
