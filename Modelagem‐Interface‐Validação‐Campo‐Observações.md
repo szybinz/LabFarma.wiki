@@ -1,4 +1,4 @@
-# Modelagem do teste web — Validação do campo de observações médicas
+# Modelagem do teste web - Validação do campo de observações médicas - (Sabrina da Silva Moreira)
 
 **Tela:** `Cadastro de idoso`  
 **URL de Teste:** `http://127.0.0.1:5500/idosos.html`  
