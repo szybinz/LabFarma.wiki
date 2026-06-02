@@ -18,29 +18,29 @@
 
 ## 2. Casos de teste derivados
 
-### CT02.1 — Classe válida (Texto alfabético comum)
+### CT02.1 - Classe válida (Texto alfabético comum)
 * **Objetivo:** Inserir um nome contendo exclusivamente letras e espaços.
 * **Massa de Dados:** Nome: `Maria Aparecida` \| Idade: `65`
 * **Resultado Esperado:** Idoso cadastrado com sucesso.
 
-### CT02.2 — Classe inválida 1 (Números no nome)
+### CT02.2 - Classe inválida 1 (Números no nome)
 * **Objetivo:** Inserir caracteres numéricos no campo Nome para garantir o bloqueio.
 * **Massa de Dados:** Nome: `Maria123` \| Idade: `65`
 * **Resultado Esperado:** Rejeição com a mensagem: `"O nome do idoso deve conter apenas caracteres alfabéticos."`
 
-### CT02.3 — Classe inválida 2 (Campo vazio)
+### CT02.3 - Classe inválida 2 (Campo vazio)
 * **Objetivo:** Enviar o formulário sem preencher o nome para validar a obrigatoriedade.
 * **Massa de Dados:** Nome: `(vazio)` \| Idade: `65`
 * **Resultado Esperado:** Rejeição com a mensagem: `"O nome do idoso é obrigatório."`
 
-### CT02.4 — Classe inválida 3 (Apenas espaços)
+### CT02.4 - Classe inválida 3 (Apenas espaços)
 * **Objetivo:** Tentar burlar a obrigatoriedade preenchendo o nome apenas com caracteres de espaço.
 * **Massa de Dados:** Nome: `    ` (4 espaços) \| Idade: `65`
 * **Resultado Esperado:** Rejeição com a mensagem: `"O nome do idoso é obrigatório."`
 
 ---
 
-## 3. Script de automação — `idosos.robot`
+## 3. Script de automação - `idosos.robot`
 
 ```robot
 *** Settings ***
@@ -116,7 +116,7 @@ Então o sistema deve apresentar a mensagem de erro
 E fecha o navegador
     Close Browser
 ```
-## 4. Relatório de execução de testes — UI Idosos CT-02
+## 4. Relatório de execução de testes - UI Idosos CT-02
 
 ### Ambiente de testes
 
