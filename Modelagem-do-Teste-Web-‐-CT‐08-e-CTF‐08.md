@@ -1,4 +1,4 @@
-# Modelagem do Teste Web — CT-08 e CTF-08
+# Modelagem do Teste Web - CT-08 e CTF-08
 
 Tela: Cadastro de Medicamentos (Associação)
 
