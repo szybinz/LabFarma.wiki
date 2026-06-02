@@ -1,4 +1,4 @@
-# Caso de Teste: CTF-06 (Aluno Pedro)
+# Caso de Teste: CTF-06 (Pedro Henrique Nascimento da Silva)
 
 | ID do Caso de Teste | CTF-06 |
 | :--- | :--- |
