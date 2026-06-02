@@ -1,4 +1,4 @@
-# Caso de Teste: CTF-01
+# Caso de Teste: CTF-01 (Aluno Pedro)
 
 | ID do Caso de Teste | CTF-01 |
 | :--- | :--- |
