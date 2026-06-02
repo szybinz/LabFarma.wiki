@@ -1,4 +1,4 @@
-# Modelagem e Automação de Interface — Cadastro de Medicamento
+# Modelagem e Automação de Interface — Cadastro de Medicamento (Aluno Pedro)
 
 Tela: ```Cadastro de Medicamento ```
 
@@ -7,7 +7,6 @@ URL de Teste: ```http://127.0.0.1:5500/medicamentos.html```
 Requisito Funcional: RF2 - Cadastro de Medicamentos
 
 Esta página documenta a modelagem por Tabela de Decisão, o script funcional do Robot Framework e o relatório final de execução para os testes de interface da tela de associação de medicamentos do LabFarma.
-
 
 Condição / Regra | CT01 | CT02 | CT03
 -- | -- | -- | --
