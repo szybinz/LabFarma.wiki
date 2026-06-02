@@ -125,13 +125,10 @@ Data de execução: 01/06/2026
 
 | Arquivo | Descrição | Link |
 | :--- | :--- | :--- |
-| log.html | Log detalhado da execução dos testes | [log.html](https://github.com/szybinz/LabFarma/blob/main/log.html) |
-| output.xml | Resultado bruto da execução dos testes | [output.xml](https://github.com/szybinz/LabFarma/blob/main/output.xml) |
-| report.html | Resumo executivo da execução dos testes |
-[output.xml](https://github.com/user-attachments/files/28486012/output.xml)
-[report.html](https://github.com/user-attachments/files/28486013/report.html)
-[log.html](https://github.com/user-attachments/files/28486020/log.html)
- [report.html](https://github.com/szybinz/LabFarma/blob/main/report.html) |
+| log.html | Log detalhado da execução dos testes | [log.html](https://github.com/user-attachments/files/28486020/log.html) |
+| output.xml | Resultado bruto da execução dos testes | [output.xml](https://github.com/user-attachments/files/28486012/output.xml) |
+| report.html | Resumo executivo da execução dos testes | [report.xml](https://github.com/user-attachments/files/28486013/report.html |
+
 
 ### Comando de execução utilizado
 py -m robot medicamentos_ct08.robot
