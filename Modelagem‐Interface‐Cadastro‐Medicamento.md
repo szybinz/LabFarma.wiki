@@ -1,4 +1,4 @@
-# Modelagem e Automação de Interface — Cadastro de Medicamento (Aluno Pedro)
+# Modelagem e Automação de Interface — Cadastro de Medicamento (Pedro Henrique Nascimento da Silva)
 
 Tela: ```Cadastro de Medicamento ```
 
