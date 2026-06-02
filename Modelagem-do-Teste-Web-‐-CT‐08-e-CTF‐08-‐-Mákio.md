@@ -140,3 +140,9 @@ Total de testes: 2 | Aprovados: 2 | Reprovados: 0
 ## Conclusão
 
 Os testes automatizados foram executados com sucesso utilizando a técnica de Análise de Valor de Borda. O sistema aceitou corretamente a dosagem mínima válida (1mg) e bloqueou a dosagem igual a zero, confirmando o comportamento esperado das regras de negócio.
+[report.html](https://github.com/user-attachments/files/28488647/report.html)
+[report.html](https://github.com/user-attachments/files/28488647/report.html)
+[log.html](https://github.com/user-attachments/files/28488648/log.html)
+[log.html](https://github.com/user-attachments/files/28488648/log.html)
+[output.xml](https://github.com/user-attachments/files/28488650/output.xml)
+[output.xml](https://github.com/user-attachments/files/28488650/output.xml)
