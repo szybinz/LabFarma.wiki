@@ -123,9 +123,9 @@ O teste CTF-03 falhou porque a mensagem retornada pelo sistema difere da mensage
 
 | Arquivo     | Descrição                               | Link |
 | ----------- | --------------------------------------- | ---- |
-| log.html    | Log detalhado da execução dos testes    |  |
-| output.xml  | Resultado bruto da execução dos testes  |  |
-| report.html | Resumo executivo da execução dos testes |  |
+| log.html    | Log detalhado da execução dos testes    | [log.html](https://github.com/user-attachments/files/28644302/log.html) |
+| output.xml  | Resultado bruto da execução dos testes  | [output.xml](https://github.com/user-attachments/files/28644298/output.xml) |
+| report.html | Resumo executivo da execução dos testes | [report.html](https://github.com/user-attachments/files/28644300/report.html) |
 
 ### Comando de execução utilizado
 
