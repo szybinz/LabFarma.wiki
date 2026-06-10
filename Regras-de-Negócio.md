@@ -21,3 +21,6 @@ O histórico de administração de medicamentos não pode ser alterado após o r
 
 # RN7
 Um cuidador ou familiar pode registrar a administração de medicamentos para o idoso cadastrado.
+
+# RN8
+Para realizar cadastro o idoso deve ter no mínimo 50 anos e no máximo 120 anos.
