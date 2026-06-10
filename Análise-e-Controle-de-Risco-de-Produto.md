@@ -7,7 +7,7 @@ $$\text{RPN} = \text{Severidade (S)} \times \text{Ocorrência (O)} \times \text{
 
 ---
 
-ID | Função | Modo de Falha | Efeito da Falha | Possível Causa | S | O | D | RPN | Ação de Controle
+ID | Função | Modo de falha | Efeito da falha | Causa raiz | S | O | D | RPN | Ação de controle
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 F1 | RF1 - Cadastro de idoso | Sistema não salva idoso | Perda de informações do paciente | Erro de banco de dados | 9 | 4 | 3 | 108 | Teste de persistência
 F2 | RF1 - Cadastro de idoso | Campos obrigatórios vazios são aceitos | Cadastro incompleto | Falha de validação | 7 | 5 | 4 | 140 | Teste de formulário
