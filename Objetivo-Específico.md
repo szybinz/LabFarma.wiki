@@ -1,4 +1,4 @@
-### Esta seção concentra as metas específicas e os marcos de engenharia que guiam o desenvolvimento da aplicação. Trata-se do detalhamento analítico das funcionalidades obrigatórias que, somadas, garantem o cumprimento integral do propósito do sistema.
+### Esta seção concentra as metas específicas e os marcos de engenharia que guiam o desenvolvimento da aplicação.
 
 * Desenvolver um módulo de cadastro de idosos: Permitir o registro seguro e centralizado dos dados do idoso, incluindo informações essenciais de saúde e contatos de emergência.
 
