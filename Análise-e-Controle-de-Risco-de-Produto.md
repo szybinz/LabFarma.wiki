@@ -1,6 +1,6 @@
 # Análise e Controle de Risco de Produto (FMEA)
 
-Esta página documenta a análise **FMEA (Failure Mode and Effects Analysis)** focada exclusivamente nas características de design do software **LabFarm Web**, mitigando riscos lógicos, arquiteturais, de segurança e de consistência de dados. Foram desconsiderados aspectos puramente operacionais, de gestão ou processos fabris. A análise foi dividida igualmente entre os 5 integrantes do grupo, totalizando 25 modos de falha.
+Esta página documenta a análise **FMEA (Failure Mode and Effects Analysis)** focada exclusivamente nas características de design do software **LabFarm Web**, mitigando riscos lógicos, arquiteturais, de segurança e de consistência de dados. Foram desconsiderados aspectos puramente operacionais, de gestão ou processos fabris. A análise final totalizou 25 modos de falha.
 
 O cálculo do RPN (Número de Prioridade de Risco) segue a fórmula:
 $$\text{RPN} = \text{Severidade (S)} \times \text{Ocorrência (O)} \times \text{Detecção (D)}$$
