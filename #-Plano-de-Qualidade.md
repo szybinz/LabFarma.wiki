@@ -56,6 +56,7 @@ Em um ambiente profissional, seriam utilizados também:
 
 * Taxa de sucesso em testes (%)
 * Tempo médio de resposta (ms)
+* Taxa de Conclusão de Tarefa (TCT)
 * Número de falhas encontradas
 * Tempo médio de correção (MTTR)
 * Disponibilidade do sistema (%)
