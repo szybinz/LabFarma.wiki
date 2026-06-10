@@ -10,12 +10,12 @@ Esta página documenta os scripts JavaScript inseridos na aba **Tests** do Postm
 
 ## Scripts de Teste por Cenário (Postman - Tests)
 
-### Caso de Teste 06.1 — Borda Inválida (Idade: 49 anos)
+### Caso de Teste 06.1 — Borda Inválida (Idade: 0 anos)
 * **Request Body (JSON):**
 ```json
 {
   "nome": "Cláudio Ferreira",
-  "idade": 49
+  "idade": 0
 }
 ```
 Scripts de Validação:
@@ -60,6 +60,27 @@ Request Body (JSON):
 {
   "nome": "Cláudio Ferreira",
   "idade": 51
+}
+```
+Scripts de validação:
+
+```JavaScript
+pm.test("Status code deve ser 201 Created para idade acima do limite", function () {
+    pm.response.to.have.status(201);
+});
+
+pm.test("Validar configuração de dados normais", function () {
+    var json = pm.response.json();
+    pm.expect(json.dados.idade).to.eql(51);
+});
+```
+Caso de Teste 06.4 — Borda Invalida superior (Idade: 121 anos)
+Request Body (JSON):
+
+```JSON
+{
+  "nome": "Cláudio Ferreira",
+  "idade": 121
 }
 ```
 Scripts de validação:
