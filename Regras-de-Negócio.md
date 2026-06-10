@@ -1,5 +1,8 @@
+# Regras de Negócio
+As Regras de Negócio (RNs) são declarações formais que definem e restringem os comportamentos do sistema, atuando como uma ponte essencial entre as necessidades dos usuários e a implementação técnica. 
+
 # RN1
-Um idoso deve estar cadastrado no sistema antes que qualquer medicamento possa ser registrado para ele.
+Para registrar um medicamento a um idoso, o idoso deve possuir um cadastro ativo no sistema.
 
 # RN2
 Cada medicamento deve possuir pelo menos um horário definido de administração.
@@ -8,7 +11,7 @@ Cada medicamento deve possuir pelo menos um horário definido de administração
 Apenas medicamentos previamente cadastrados podem ser marcados como administrados.
 
 # RN4
-Cada registro de administração de medicamento deve armazenar data, horário e responsável pelo registro.
+O sistema deve registrar automaticamente a data, o horário exato e o ID do usuário logado (responsável) a cada registro de administração.
 
 # RN5
 O sistema deve permitir que um mesmo idoso possua múltiplos medicamentos cadastrados.
