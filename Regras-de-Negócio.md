@@ -11,10 +11,10 @@ Cada medicamento deve possuir pelo menos um horário definido de administração
 Apenas medicamentos previamente cadastrados podem ser marcados como administrados.
 
 # RN4
-O sistema deve registrar automaticamente a data, o horário exato e o ID do usuário logado (responsável) a cada registro de administração.
+Deve ser registrado automaticamente a data, o horário exato e o ID do usuário logado (responsável) a cada registro de administração.
 
 # RN5
-O sistema deve permitir que um mesmo idoso possua múltiplos medicamentos cadastrados.
+Deve ser permitido que um mesmo idoso possua múltiplos medicamentos cadastrados.
 
 # RN6
 O histórico de administração de medicamentos não pode ser alterado após o registro, para garantir a confiabilidade das informações.
