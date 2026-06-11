@@ -1,15 +1,11 @@
-### Personas
+## Personas
 
 Persona | Papel / Perfil | Ações no Sistema (O que faz) | Objetivos e Necessidades (Para que faz)
 -- | -- | -- | --
 Mariana | Cuidadora Familiar | • Cadastrar o perfil do idoso (dados básicos e condições de saúde) [HU1].• Cadastrar medicamentos (dosagens, dias e horários) [HU2].• Marcar medicamento como "tomado" assim que administrado [HU3].• Visualizar histórico ou relatório semanal de adesão [HU4]. | • Centralizar e gerenciar toda a rotina de cuidados em um só lugar [HU1].• Contar com alertas automáticos para evitar confusões ou esquecimentos da receita [HU2].• Registrar o horário exato da aplicação [HU3].• Acompanhar o tratamento e compartilhar dados confiáveis com o médico nas consultas [HU4].
 Seu José | Idoso / Beneficiário do cuidado | • Ter seu perfil e saúde mapeados no sistema [HU1].• Ter seus remédios e receitas vinculados à plataforma [HU2].• Marcar o medicamento como "tomado" por conta própria (com apenas um clique) [HU3]. | • Garantir que sua rotina de saúde esteja organizada [HU1].• Evitar erros de dosagem ou esquecimentos de remédios da receita [HU2].• Confirmar de forma rápida que ingeriu a dose para interromper os alertas daquele horário [HU3].
 
-<!--StartFragment--><html><head></head><body>
-Persona | Papel / Perfil | Ações no Sistema (O que faz) | Objetivos e Necessidades (Para que faz)
--- | -- | -- | --
-Mariana | Cuidadora Familiar | • Cadastrar o perfil do idoso (dados básicos e condições de saúde) [HU1].• Cadastrar medicamentos (dosagens, dias e horários) [HU2].• Marcar medicamento como "tomado" assim que administrado [HU3].• Visualizar histórico ou relatório semanal de adesão [HU4]. | • Centralizar e gerenciar toda a rotina de cuidados em um só lugar [HU1].• Contar com alertas automáticos para evitar confusões ou esquecimentos da receita [HU2].• Registrar o horário exato da aplicação [HU3].• Acompanhar o tratamento e compartilhar dados confiáveis com o médico nas consultas [HU4].
-Seu José | Idoso / Beneficiário do cuidado | • Ter seu perfil e saúde mapeados no sistema [HU1].• Ter seus remédios e receitas vinculados à plataforma [HU2].• Marcar o medicamento como "tomado" por conta própria (com apenas um clique) [HU3]. | • Garantir que sua rotina de saúde esteja organizada [HU1].• Evitar erros de dosagem ou esquecimentos de remédios da receita [HU2].• Confirmar de forma rápida que ingeriu a dose para interromper os alertas daquele horário [HU3].
+## Histórias de Usuário
 
 ### HU1: Cadastro do Idoso
 
