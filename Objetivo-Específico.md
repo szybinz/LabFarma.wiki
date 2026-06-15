@@ -1,11 +1,9 @@
-### Esta seção concentra as metas específicas e os marcos de engenharia que guiam o desenvolvimento da aplicação.
+* Permitir o cadastro de idosos no sistema.
 
-* Desenvolver um módulo de cadastro de idosos: Permitir o registro seguro e centralizado dos dados do idoso, incluindo informações essenciais de saúde e contatos de emergência.
+* Permitir o cadastro de medicamentos e horários de administração.
 
-* Implementar a gestão de cronogramas de medicação: Viabilizar o cadastro detalhado de medicamentos, associando dosagens, frequências e horários específicos para automação de rotinas.
+* Permitir que familiares ou cuidadores marquem quando um medicamento foi tomado.
 
-* Criar um mecanismo de validação de tomadas: Oferecer uma interface intuitiva para que familiares ou cuidadores registrem, em tempo real, a confirmação de que o medicamento foi administrado.
+* Registrar um histórico de administração de medicamentos.
 
-* Estruturar um banco de dados de histórico médico: Armazenar de forma cronológica o registro de todas as medicações tomadas, atrasadas ou perdidas, gerando uma trilha de auditoria confiável para consultas médicas.
-
-* Prover um ambiente colaborativo e multiusuário: Permitir o acesso simultâneo e a sincronização de dados entre diferentes cuidadores e membros da família, garantindo que todos acompanhem a rotina do idoso de forma integrada.
+* Facilitar o acompanhamento da rotina de medicação por diferentes membros da família.
