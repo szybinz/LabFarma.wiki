@@ -1,3 +1,3 @@
-O sistema LabFarma tem como objetivo ajudar famílias no gerenciamento do uso de medicamentos de idosos, permitindo o cadastro de medicamentos, horários de administração e o registro das doses tomadas.
+O sistema LabFarma tem como objetivo ajudar famílias no gerenciamento do uso de medicamentos de idosos..
 
 A plataforma busca facilitar o acompanhamento da rotina de medicação, promovendo maior organização e reduzindo o risco de esquecimentos ou erros na administração dos remédios. Além disso, o sistema permite que diferentes familiares ou cuidadores acompanhem o histórico de medicações, garantindo maior transparência e colaboração no cuidado com a saúde do idoso.
