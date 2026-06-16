@@ -17,7 +17,7 @@ O sistema deve permitir o cadastro de idosos contendo informações básicas, co
 | **Dado que** | O usuário está na tela de cadastro de idoso |
 | **Quando** | Ele informar nome e idade válidos |
 | **E** | Clicar em "Salvar" |
-| **Então** | O sistema deve registrar o idoso e exibir uma confirmação de cadastro realizado. |
+| **Então** | O sistema deve exibir uma mensagem de confirmação de cadastro realizado com sucesso. |
 
 ---
 
@@ -31,9 +31,10 @@ O sistema deve permitir o cadastro de medicamentos associados a um idoso, inclui
 ### Critério de Aceitação
 | Cenário | Cadastro de medicamento |
 | :--- | :--- |
-| **Dado que** | Um idoso está cadastrado no sistema |
-| **Quando** | O usuário cadastrar um medicamento com nome e horário |
-| **Então** | O sistema deve associar o medicamento ao idoso e salvar as informações no banco de dados. |
+| **Dado que** | O usuário está na tela de cadastro de medicamento de um idoso |
+| **Quando** | Ele informar o nome e o horário válidos |
+| **E** | Clicar em "Salvar" |
+| **Então** | O sistema deve exibir o novo medicamento listado no perfil do idoso correspondente. |
 
 ---
 
@@ -47,9 +48,9 @@ O sistema deve permitir que o usuário registre quando um medicamento foi admini
 ### Critério de Aceitação
 | Cenário | Registrar medicamento como tomado |
 | :--- | :--- |
-| **Dado que** | Existe um medicamento cadastrado |
-| **Quando** | O usuário clicar em "Medicamento tomado" |
-| **Então** | O sistema deve registrar a data e horário e salvar o registro no histórico. |
+| **Dado que** | O usuário está visualizando a listagem de medicamentos pendentes do idoso |
+| **Quando** | Ele clicar no botão "Medicamento tomado" |
+| **Então** | O sistema deve atualizar o status do medicamento para "Administrado" com a data e horário atuais na tela. |
 
 ---
 
@@ -63,9 +64,9 @@ O sistema deve permitir a visualização do histórico de medicamentos administr
 ### Critério de Aceitação
 | Cenário | Visualizar histórico |
 | :--- | :--- |
-| **Dado que** | Existem registros de medicamentos administrados |
+| **Dado que** | Existem registros de medicamentos administrados para o idoso selecionado |
 | **Quando** | O usuário acessar a tela de histórico |
-| **Então** | O sistema deve exibir a lista de medicamentos e suas respectivas datas e horários de administração. |
+| **Então** | O sistema deve exibir a lista cronológica contendo o nome dos medicamentos e suas respectivas datas e horários de administração. |
 
 ---
 
@@ -81,7 +82,7 @@ O sistema deve restringir as funcionalidades de alteração cadastral para admin
 | :--- | :--- |
 | **Dado que** | O usuário está logado com o perfil de "Cuidador" |
 | **Quando** | Ele tentar acessar a tela de exclusão de registros ou histórico global de auditoria |
-| **Então** | O sistema deve bloquear a visualização, exibir uma mensagem de erro de permissão e retornar HTTP 403. |
+| **Então** | O sistema deve redirecionar o usuário para uma página de erro de permissão (Acesso Negado). |
 
 ---
 
@@ -95,9 +96,9 @@ O sistema deve emitir um alerta visual/notificação na tela principal quando um
 ### Critério de Aceitação
 | Cenário | Disparo de alerta de medicação pendente |
 | :--- | :--- |
-| **Dado que** | Existe um medicamento agendado para o horário atual |
-| **Quando** | O horário do sistema atingir a janela configurada e o status ainda estiver "Pendente" |
-| **Então** | O sistema deve destacar o card do idoso em vermelho no painel central e emitir uma notificação em tempo real. |
+| **Dado que** | Existe um medicamento agendado cujo horário atual está dentro da janela configurada |
+| **Quando** | O usuário estiver no painel central e o status da medicação ainda for "Pendente" |
+| **Então** | O sistema deve destacar o card do idoso na cor vermelha e exibir uma notificação visual em tempo real. |
 
 ---
 
@@ -113,7 +114,7 @@ O sistema deve permitir a exportação em formato PDF do histórico completo de 
 | :--- | :--- |
 | **Dado que** | O usuário está na página de histórico de um idoso específico |
 | **Quando** | Ele selecionar um período de datas válido e clicar em "Exportar PDF" |
-| **Então** | O sistema deve gerar um documento estruturado contendo a lista de doses aplicadas, falhas e observações clínicas daquele período. |
+| **Então** | O sistema deve iniciar o download do arquivo PDF estruturado contendo a lista de doses aplicadas, falhas e observações do período. |
 
 ---
 
@@ -127,6 +128,6 @@ O sistema deve debitar a quantidade total de comprimidos/doses do estoque a cada
 ### Critério de Aceitação
 | Cenário | Notificação de medicamento acabando |
 | :--- | :--- |
-| **Dado que** | Um medicamento possui 1 comprimido restante no estoque |
-| **Quando** | O cuidador registrar a administração da penúltima dose |
-| **Então** | O sistema deve decrementar o estoque para 0 e exibir um aviso de "Estoque Crítico / Necessita de Compra". |
+| **Dado que** | Um medicamento possui apenas 1 unidade restante informada no estoque |
+| **Quando** | O cuidador registrar a administração desta penúltima dose |
+| **Então** | O sistema deve exibir na tela um aviso visual de "Estoque Crítico / Necessita de Compra". |
