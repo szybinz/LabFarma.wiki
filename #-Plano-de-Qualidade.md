@@ -1,6 +1,6 @@
 ## 1. Índice de Qualidade Pretendido
 
-Os atributos de qualidade a seguir, foram considerados relevantes para o projeto e elaborado com os índices pretendidos.
+Os atributos de qualidade a seguir foram considerados relevantes para o projeto e elaborados com os índices de conformidade pretendidos:
 
 * Adequação funcional: 95% 
 * Eficiência de desempenho: 85%
@@ -13,76 +13,69 @@ Os atributos de qualidade a seguir, foram considerados relevantes para o projeto
 
 ## 2. Atributos de Qualidade e Justificativa
 
-Os atributos de qualidade foram definidos com base no modelo da ISO/IEC 25010, considerando as necessidades do sistema LabFarma.
+Os atributos de qualidade foram definidos com base no modelo da ISO/IEC 25010, considerando as necessidades específicas do sistema LabFarma:
 
-* Adequação funcional: essencial para garantir que o sistema atenda corretamente às funcionalidades de cadastro, controle e acompanhamento de medicamentos.
-* Eficiência de desempenho: importante para garantir respostas rápidas, principalmente no acesso às informações de medicação.
-* Compatibilidade: necessária para funcionamento em diferentes dispositivos (celular e computador).
-* Usabilidade: fundamental, pois o sistema será utilizado por idosos e cuidadores, exigindo interface simples e intuitiva.
-* Confiabilidade: garante que o sistema funcione corretamente sem falhas, evitando perda de dados importantes.
-* Segurança: protege dados sensíveis relacionados à saúde dos usuários.
-* Manutenibilidade: importante para facilitar futuras melhorias e correções.
-* Portabilidade: permite adaptação do sistema para diferentes ambientes.
+* **Adequação funcional:** Essencial para garantir que o sistema atenda corretamente às funcionalidades de cadastro, controle e acompanhamento de medicamentos sem comportamentos imprevistos.
+* **Eficiência de desempenho:** Importante para garantir respostas rápidas aos cuidadores, principalmente no acesso imediato às informações de medicação em situações de rotina.
+* **Compatibilidade:** Necessária para o funcionamento harmônico em diferentes dispositivos (celular e computador) compartilhando a mesma base de dados.
+* **Usabilidade:** Fundamental, pois o sistema será utilizado por pessoas de perfis diversos (incluindo potencialmente idosos e cuidadores familiares), exigindo interface simples, limpa e intuitiva.
+* **Confiabilidade:** Garante que o sistema funcione corretamente sem interrupções ou falhas críticas, evitando a perda de históricos médicos importantes.
+* **Segurança:** Protege dados sensíveis e registros relacionados à saúde dos usuários cadastrados.
+* **Manutenibilidade:** Importante para garantir que o código seja modular e bem documentado, facilitando futuras melhorias e correções pelo grupo.
+* **Portabilidade:** Permite a fácil adaptação e implantação do sistema em diferentes ambientes de hospedagem web.
 
 ## 3. Metas Quantitativas (Critérios Mensuráveis)
 
-* Adequação funcional: ≥ 95% dos requisitos implementados corretamente
-* Eficiência de desempenho: tempo de resposta ≤ 2 segundos
-* Compatibilidade: funcionamento em ≥ 90% dos navegadores modernos
-* Usabilidade: taxa de sucesso do usuário ≥ 90% em tarefas básicas
-* Confiabilidade: disponibilidade ≥ 95%
-* Segurança: 0 falhas críticas identificadas
-* Manutenibilidade: tempo médio de correção ≤ 48h
-* Portabilidade: execução em pelo menos 2 ambientes distintos
+* **Adequação funcional:** ≥ 95% dos requisitos funcionais (RFs) implementados e homologados com sucesso.
+* **Eficiência de desempenho:** Tempo de resposta da API e carregamento de telas ≤ 2 segundos em condições normais de rede.
+* **Compatibilidade:** Funcionamento adequado e sem quebras de layout em ≥ 90% dos navegadores modernos (base Chromium e Gecko).
+* **Usabilidade:** Taxa de sucesso do usuário ≥ 90% na execução de tarefas básicas de fluxo (ex: registrar dose tomada).
+* **Confiabilidade:** Disponibilidade do ambiente de aplicação de ≥ 95% durante o período de avaliação.
+* **Segurança:** 0 falhas críticas ou exposição de dados expostas em console ou URLs.
+* **Manutenibilidade:** Tempo médio de correção de bugs impeditivos ≤ 48 horas após a identificação.
+* **Portabilidade:** Execução e build validados com sucesso em pelo menos 2 ambientes distintos (Ambiente Local de Desenvolvimento e Ambiente de Nuvem/Homologação).
 
-## 4. Metodologia de Validação
+---
 
-A validação da qualidade será realizada por meio de:
+## 4. Metodologia de Validação (Processo, Ambiente e Ferramentas)
 
-* Testes funcionais baseados nos requisitos do sistema
-* Testes de usabilidade com usuários simulados
-* Testes de desempenho para medir tempo de resposta
-* Revisões de código
-* Testes manuais durante o desenvolvimento
+A garantia da qualidade do sistema LabFarma seguirá uma metodologia estruturada em três pilares fundamentais, adaptada para o escopo do projeto acadêmico, mantendo o rigor técnico de engenharia de software.
 
-Em um ambiente profissional, seriam utilizados também:
+### 4.1. Processo de Garantia de Qualidade
+A validação da qualidade ocorre de forma contínua ao longo do ciclo de desenvolvimento, estruturada nas seguintes etapas de processo:
 
-* Testes automatizados (unitários e de integração)
-* Testes de carga com múltiplos usuários simultâneos
-* Auditorias de segurança
-* Monitoramento contínuo (logs e métricas em tempo real)
+1. **Revisão por Pares (*Peer Review*):** Antes de integrar qualquer nova funcionalidade à ramificação principal do repositório (`main`), o código gerado passa por uma revisão visual de outro membro do grupo para checar a legibilidade e aderência aos requisitos.
+2. **Ciclo de Testes de Caixa-Preta (Funcionais):** Para cada Requisito Funcional (RF) finalizado, são executados manualmente os cenários definidos nos Critérios de Aceitação (BDD). Se o comportamento observado divergir do documento, a tarefa retorna para correção.
+3. **Avaliação Heurística de Interface:** Inspeção visual da interface focando nas Heurísticas de Nielsen, priorizando a consistência de botões, prevenção de erros de digitação e clareza nas mensagens de feedback para o cuidador.
 
-## 5. Métricas Utilizadas
+### 4.2. Ambiente de Testes
+Para isolar o comportamento do sistema e garantir testes realistas, o processo de validação utiliza dois ambientes controlados:
 
-* Taxa de sucesso em testes (%)
-* Tempo médio de resposta (ms)
-* Taxa de Conclusão de Tarefa (TCT)
-* Número de falhas encontradas
-* Tempo médio de correção (MTTR)
-* Disponibilidade do sistema (%)
-* Número de vulnerabilidades detectadas
+* **Ambiente de Homologação (Staging):** O sistema é implantado de forma contínua em servidores de nuvem de livre acesso (ex: Render, Vercel ou Railway), simulando perfeitamente a execução real na web e o consumo do banco de dados remoto (ex: Supabase/MySQL nuvem).
+* **Ambiente do Cliente (Dispositivos/Browsers):** A validação de layout e comportamento responsivo é feita nos navegadores **Google Chrome** e **Mozilla Firefox**, utilizando o simulador de dispositivos móveis integrado para checar resoluções de Desktop e Mobile (smartphones).
 
-## 6. Ferramentas e Procedimentos de Medição
+### 4.3. Ferramentas e Procedimentos de Medição
+A tabela abaixo descreve as ferramentas gratuitas e acessíveis utilizadas pelo grupo para medir cada atributo da ISO 25010:
 
-No contexto do projeto (faculdade):
-* Testes manuais no sistema
-* Uso de console do navegador (F12) para medir tempo de resposta
-* Checklists de requisitos
-* Avaliação entre membros do grupo
-Em um cenário profissional:
-* Ferramentas de teste automatizado (ex: JUnit, Selenium)
-* Ferramentas de performance (ex: JMeter)
-* Análise de código (ex: SonarQube)
-* Monitoramento (ex: Grafana, Prometheus)
-* Testes de segurança (ex: OWASP ZAP)
+| Atributo de Qualidade | Ferramenta Utilizada | Procedimento Prático de Medição |
+| :--- | :--- | :--- |
+| **Adequação Funcional** | Matriz de Rastreabilidade / Checklist | Cruzamento manual dos Critérios de Aceitação com os resultados obtidos na interface (Passou/Falhou). |
+| **Eficiência de Desempenho** | Chrome DevTools (Abas *Network* e *Lighthouse*) | Monitoramento do tempo de requisição de rede e auditoria automatizada do Lighthouse para certificar que o tempo está abaixo de 2s. |
+| **Compatibilidade** | Modo de Inspeção Responsiva (DevTools) | Redimensionamento da janela simulando telas comuns de smartphones (ex: iPhone SE, Androids médios) para validar se o menu e tabelas se adaptam. |
+| **Usabilidade** | Teste com Usuário Simulado (Cronometrado) | Convidar um terceiro (fora do desenvolvimento) para realizar tarefas como "Cadastrar um Medicamento", medindo a taxa de sucesso e dificuldades encontradas. |
+| **Confiabilidade & Segurança** | Console do Navegador / Teste de Queda de Rede | Monitoramento de erros de runtime lançados no console (F12) e simulação de perda de conectividade (Modo *Offline* no navegador) para checar o comportamento do sistema. |
 
-## 7. Métodos Não Viáveis no Projeto Acadêmico
+---
 
-Alguns métodos não são viáveis no contexto da disciplina, mas seriam aplicados em um cenário real:
+## 5. Plano de Coleta de Métricas
 
-* Testes de carga em larga escala: simular milhares de usuários simultâneos
-* Auditorias completas de segurança: realizadas por especialistas
-* Monitoramento contínuo em produção
-* Testes com usuários reais em grande escala
+A coleta de dados será consolidada ao fim de cada entrega de sprint/iteração acadêmica através das seguintes fórmulas e indicadores:
 
-No contexto profissional, esses métodos seriam fundamentais para garantir escalabilidade, segurança e confiabilidade do sistema.
+* **Percentual de Sucesso de Requisitos (PSR):**
+  $$PSR = \left( \frac{\text{Número de RFs Homologados com Sucesso}}{\text{Total de RFs Planejados para a Entrega}} \right) \times 100$$
+
+* **Tempo Médio de Resposta (TMR):** Média aritmética obtida através do disparo de 5 requisições consecutivas de inserção/leitura de dados medidas pela aba *Network* do navegador.
+
+* **Taxa de Conclusão de Tarefa (TCT):** Mapeamento binário (1 para sucesso sem auxílio, 0 para falha ou necessidade de ajuda técnica) aplicado aos testes de usabilidade com usuários.
+
+* **Densidade de Defeitos:** Registro do número de inconformidades críticas de software mapeadas durante a iteração em relação ao volume de código e telas desenvolvidas, garantindo sua resolução antes da apresentação final.
