@@ -16,7 +16,7 @@ Mapeamento das partições de estoque e limites de transição para o disparo do
 | Partição | Tipo | Limite Inferior (Borda) | Limite Superior (Borda) | Valores de Teste (BVA) |
 | :--- | :--- | :--- | :--- | :--- |
 | **P1: Estoque Crítico (Gatilho)** | Válida para Alerta | 0 unidades | 1 unidade | **0** (Mínimo absoluto / Crítico) e **1** (Limite exato de corte do alerta) |
-| **P2: Estoque Regular** | Inválida para Alerta | 2 unidades | $+\infty$ | **2** (Primeiro valor acima do limite crítico) |
+| **P2: Estoque Regular** | Inválida para Alerta | 2 unidades | 999 | **2** (Primeiro valor acima do limite crítico) |
 
 ### Passos de Execução
 1. Atualizar via banco de dados o estoque de medicamentos específicos para as quantidades exatas de borda mapeadas na tabela.
